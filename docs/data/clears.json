@@ -144778,5 +144778,453 @@
       "Yanjan@伊弗利特": "Paladin",
       "鮭魚明太子@迦樓羅": "Pictomancer"
     }
+  },
+  {
+    "code": "mg4BRnLfxKqYH31Z",
+    "title": "Futures Rewritten",
+    "encounter": "Futures Rewritten",
+    "players": [
+      "帝凜月@鳳凰",
+      "巧克力熱果凍@迦樓羅",
+      "彩虹閃光@迦樓羅",
+      "佩佩嘎鳳@迦樓羅",
+      "瀟湘夜雨@鳳凰",
+      "鹿鳴月芽@巴哈姆特",
+      "友原伊@伊弗利特",
+      "水草@迦樓羅"
+    ],
+    "fight_id": 3,
+    "duration_ms": 1115135,
+    "clear_dt_ms": 1795443313653,
+    "jobs": {
+      "帝凜月@鳳凰": "DarkKnight",
+      "巧克力熱果凍@迦樓羅": "Pictomancer",
+      "彩虹閃光@迦樓羅": "Scholar",
+      "佩佩嘎鳳@迦樓羅": "WhiteMage",
+      "瀟湘夜雨@鳳凰": "Ninja",
+      "鹿鳴月芽@巴哈姆特": "Warrior",
+      "友原伊@伊弗利特": "Dancer",
+      "水草@迦樓羅": "Reaper"
+    }
+  },
+  {
+    "code": "mg4BRnLfxKqYH31Z",
+    "title": "Futures Rewritten",
+    "encounter": "Futures Rewritten",
+    "players": [
+      "帝凜月@鳳凰",
+      "巧克力熱果凍@迦樓羅",
+      "彩虹閃光@迦樓羅",
+      "佩佩嘎鳳@迦樓羅",
+      "瀟湘夜雨@鳳凰",
+      "鹿鳴月芽@巴哈姆特",
+      "友原伊@伊弗利特",
+      "水草@迦樓羅"
+    ],
+    "fight_id": 5,
+    "duration_ms": 1119238,
+    "clear_dt_ms": 1795444993930,
+    "jobs": {
+      "帝凜月@鳳凰": "DarkKnight",
+      "巧克力熱果凍@迦樓羅": "Pictomancer",
+      "彩虹閃光@迦樓羅": "Scholar",
+      "佩佩嘎鳳@迦樓羅": "WhiteMage",
+      "瀟湘夜雨@鳳凰": "Ninja",
+      "鹿鳴月芽@巴哈姆特": "Warrior",
+      "友原伊@伊弗利特": "Dancer",
+      "水草@迦樓羅": "Reaper"
+    }
+  },
+  {
+    "code": "mg4BRnLfxKqYH31Z",
+    "title": "Futures Rewritten",
+    "encounter": "Futures Rewritten",
+    "players": [
+      "帝凜月@鳳凰",
+      "巧克力熱果凍@迦樓羅",
+      "彩虹閃光@迦樓羅",
+      "佩佩嘎鳳@迦樓羅",
+      "瀟湘夜雨@鳳凰",
+      "鹿鳴月芽@巴哈姆特",
+      "友原伊@伊弗利特",
+      "水草@迦樓羅"
+    ],
+    "fight_id": 8,
+    "duration_ms": 1127853,
+    "clear_dt_ms": 1795448123017,
+    "jobs": {
+      "帝凜月@鳳凰": "DarkKnight",
+      "巧克力熱果凍@迦樓羅": "Pictomancer",
+      "彩虹閃光@迦樓羅": "Scholar",
+      "佩佩嘎鳳@迦樓羅": "WhiteMage",
+      "瀟湘夜雨@鳳凰": "Ninja",
+      "鹿鳴月芽@巴哈姆特": "Warrior",
+      "友原伊@伊弗利特": "Dancer",
+      "水草@迦樓羅": "Reaper"
+    }
+  },
+  {
+    "code": "4fHvk8YmQ2bRTwLM",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "Levia炭@利維坦",
+      "抹茶ouo@迦樓羅",
+      "Gndd@鳳凰",
+      "納爾遜@鳳凰",
+      "天羽若晴@巴哈姆特",
+      "Equno@迦樓羅",
+      "皮咖@鳳凰",
+      "卡丁醇@利維坦"
+    ],
+    "fight_id": 10,
+    "duration_ms": 1121291,
+    "clear_dt_ms": 1795445840800,
+    "jobs": {
+      "Levia炭@利維坦": "DarkKnight",
+      "抹茶ouo@迦樓羅": "Pictomancer",
+      "Gndd@鳳凰": "Dancer",
+      "納爾遜@鳳凰": "Dragoon",
+      "天羽若晴@巴哈姆特": "Sage",
+      "Equno@迦樓羅": "WhiteMage",
+      "皮咖@鳳凰": "Samurai",
+      "卡丁醇@利維坦": "Paladin"
+    }
+  },
+  {
+    "code": "gfBQp8ZVAd3z6P4J",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "Dj@巴哈姆特",
+      "吸貓貓@迦樓羅",
+      "五條和希@泰坦",
+      "哲別@利維坦",
+      "豆腐出沒注意@利維坦",
+      "冰栗子@巴哈姆特",
+      "夢璃@奧汀",
+      "帝云@巴哈姆特"
+    ],
+    "fight_id": 14,
+    "duration_ms": 1123587,
+    "clear_dt_ms": 1795444933286,
+    "jobs": {
+      "Dj@巴哈姆特": "DarkKnight",
+      "吸貓貓@迦樓羅": "Paladin",
+      "五條和希@泰坦": "Samurai",
+      "哲別@利維坦": "Dancer",
+      "豆腐出沒注意@利維坦": "Astrologian",
+      "冰栗子@巴哈姆特": "Sage",
+      "夢璃@奧汀": "Dragoon",
+      "帝云@巴哈姆特": "Pictomancer"
+    }
+  },
+  {
+    "code": "gfBQp8ZVAd3z6P4J",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "Dj@巴哈姆特",
+      "吸貓貓@迦樓羅",
+      "五條和希@泰坦",
+      "哲別@利維坦",
+      "丶芊菓@伊弗利特",
+      "豆腐出沒注意@利維坦",
+      "夢璃@奧汀",
+      "帝云@巴哈姆特"
+    ],
+    "fight_id": 16,
+    "duration_ms": 1126456,
+    "clear_dt_ms": 1795447529691,
+    "jobs": {
+      "Dj@巴哈姆特": "DarkKnight",
+      "吸貓貓@迦樓羅": "Paladin",
+      "五條和希@泰坦": "Samurai",
+      "哲別@利維坦": "Dancer",
+      "丶芊菓@伊弗利特": "Scholar",
+      "豆腐出沒注意@利維坦": "Astrologian",
+      "夢璃@奧汀": "Dragoon",
+      "帝云@巴哈姆特": "Pictomancer"
+    }
+  },
+  {
+    "code": "jfJ9Narw81RtW4Zg",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "良女易悲@伊弗利特",
+      "雪玥owo@鳳凰",
+      "浮米@泰坦",
+      "Cangel@奧汀",
+      "Whitew@迦樓羅",
+      "弎拾@伊弗利特",
+      "Mogg@伊弗利特",
+      "今天還沒練琴@伊弗利特"
+    ],
+    "fight_id": 10,
+    "duration_ms": 1118210,
+    "clear_dt_ms": 1795518596381,
+    "jobs": {
+      "良女易悲@伊弗利特": "Bard",
+      "雪玥owo@鳳凰": "Paladin",
+      "浮米@泰坦": "Scholar",
+      "Cangel@奧汀": "DarkKnight",
+      "Whitew@迦樓羅": "Samurai",
+      "弎拾@伊弗利特": "Monk",
+      "Mogg@伊弗利特": "Astrologian",
+      "今天還沒練琴@伊弗利特": "Pictomancer"
+    }
+  },
+  {
+    "code": "pjBJ7vWFwyDnQPCk",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "帝云@巴哈姆特",
+      "拉肥叉燒@巴哈姆特",
+      "Equno@迦樓羅",
+      "皮咖@鳳凰",
+      "Yu丷咩@奧汀",
+      "丶芊菓@伊弗利特",
+      "海獺小偷@奧汀",
+      "卡丁醇@利維坦"
+    ],
+    "fight_id": 4,
+    "duration_ms": 1113942,
+    "clear_dt_ms": 1795532672529,
+    "jobs": {
+      "帝云@巴哈姆特": "Pictomancer",
+      "拉肥叉燒@巴哈姆特": "Reaper",
+      "Equno@迦樓羅": "WhiteMage",
+      "皮咖@鳳凰": "Samurai",
+      "Yu丷咩@奧汀": "Bard",
+      "丶芊菓@伊弗利特": "Scholar",
+      "海獺小偷@奧汀": "DarkKnight",
+      "卡丁醇@利維坦": "Paladin"
+    }
+  },
+  {
+    "code": "jrg4mK21cCnB7yWf",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "Yabi@迦樓羅",
+      "Bxstar@迦樓羅",
+      "P豚@迦樓羅",
+      "跑酷大師@迦樓羅",
+      "焦糖地瓜rj@迦樓羅",
+      "方糖拉@利維坦",
+      "精靈遊俠@巴哈姆特",
+      "肉鬆·伊蕾娜@迦樓羅"
+    ],
+    "fight_id": 4,
+    "duration_ms": 1116994,
+    "clear_dt_ms": 1795531879336,
+    "jobs": {
+      "Yabi@迦樓羅": "DarkKnight",
+      "Bxstar@迦樓羅": "Pictomancer",
+      "P豚@迦樓羅": "Paladin",
+      "跑酷大師@迦樓羅": "Ninja",
+      "焦糖地瓜rj@迦樓羅": "Bard",
+      "方糖拉@利維坦": "WhiteMage",
+      "精靈遊俠@巴哈姆特": "Dragoon",
+      "肉鬆·伊蕾娜@迦樓羅": "Sage"
+    }
+  },
+  {
+    "code": "hBkVCJftjgG61XA4",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "異累k@迦樓羅",
+      "愛食素蝦麵@伊弗利特",
+      "阿吉美眉@巴哈姆特",
+      "紅玉@巴哈姆特",
+      "亂喵@巴哈姆特",
+      "Re晞忒璐@利維坦",
+      "不可@鳳凰",
+      "韓若@伊弗利特"
+    ],
+    "fight_id": 4,
+    "duration_ms": 1121370,
+    "clear_dt_ms": 1795614011068,
+    "jobs": {
+      "異累k@迦樓羅": "WhiteMage",
+      "愛食素蝦麵@伊弗利特": "Paladin",
+      "阿吉美眉@巴哈姆特": "DarkKnight",
+      "紅玉@巴哈姆特": "Viper",
+      "亂喵@巴哈姆特": "Sage",
+      "Re晞忒璐@利維坦": "Dancer",
+      "不可@鳳凰": "Monk",
+      "韓若@伊弗利特": "Pictomancer"
+    }
+  },
+  {
+    "code": "bt79m6KdxQqczjLJ",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "Sheep@迦樓羅",
+      "楓林爺爺@鳳凰",
+      "Dh@伊弗利特",
+      "托里夜@奧汀",
+      "阿冠@迦樓羅",
+      "Yalei@迦樓羅",
+      "光之小企鵝@伊弗利特",
+      "Bello@伊弗利特"
+    ],
+    "fight_id": 4,
+    "duration_ms": 1124598,
+    "clear_dt_ms": 1795582139994,
+    "jobs": {
+      "Sheep@迦樓羅": "Ninja",
+      "楓林爺爺@鳳凰": "Paladin",
+      "Dh@伊弗利特": "Viper",
+      "托里夜@奧汀": "DarkKnight",
+      "阿冠@迦樓羅": "Dancer",
+      "Yalei@迦樓羅": "Scholar",
+      "光之小企鵝@伊弗利特": "Pictomancer",
+      "Bello@伊弗利特": "Astrologian"
+    }
+  },
+  {
+    "code": "B8RYkrFC1fHAJyNW",
+    "title": "Futures Rewritten",
+    "encounter": "Futures Rewritten",
+    "players": [
+      "卡丁醇@利維坦",
+      "三色豆佐香菜@利維坦",
+      "Memori@巴哈姆特",
+      "納爾遜@鳳凰",
+      "尤吉歐@伊弗利特",
+      "是瑞奇阿@迦樓羅",
+      "Nana@伊弗利特",
+      "哲別@利維坦"
+    ],
+    "fight_id": 20,
+    "duration_ms": 1119326,
+    "clear_dt_ms": 1795783265500,
+    "jobs": {
+      "卡丁醇@利維坦": "Paladin",
+      "三色豆佐香菜@利維坦": "Scholar",
+      "Memori@巴哈姆特": "RedMage",
+      "納爾遜@鳳凰": "Dragoon",
+      "尤吉歐@伊弗利特": "WhiteMage",
+      "是瑞奇阿@迦樓羅": "Samurai",
+      "Nana@伊弗利特": "DarkKnight",
+      "哲別@利維坦": "Dancer"
+    }
+  },
+  {
+    "code": "4BkGPAYKbRrFtV7H",
+    "title": "絕伊甸1127",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "浮米@泰坦",
+      "閻龍@利維坦",
+      "黑洛肥@巴哈姆特",
+      "七詩@奧汀",
+      "闇夜@巴哈姆特",
+      "Amalos@利維坦",
+      "Natsum@奧汀",
+      "逢魔時王@迦樓羅"
+    ],
+    "fight_id": 4,
+    "duration_ms": 1115826,
+    "clear_dt_ms": 1795712858125,
+    "jobs": {
+      "浮米@泰坦": "Scholar",
+      "閻龍@利維坦": "Paladin",
+      "黑洛肥@巴哈姆特": "Machinist",
+      "七詩@奧汀": "Monk",
+      "闇夜@巴哈姆特": "DarkKnight",
+      "Amalos@利維坦": "Reaper",
+      "Natsum@奧汀": "WhiteMage",
+      "逢魔時王@迦樓羅": "Pictomancer"
+    }
+  },
+  {
+    "code": "YnTtfxhvpyXa4kZF",
+    "title": "Futures Rewritten",
+    "encounter": "Omega / Omega-M / Alpha Omega",
+    "players": [
+      "浮米@泰坦",
+      "冥淵殞落之王@伊弗利特",
+      "Souru@利維坦",
+      "甜甜的小仙女@巴哈姆特",
+      "Levia炭@利維坦",
+      "Flag@伊弗利特",
+      "Nemo捏摸@利維坦",
+      "阿曼妮西斯@迦樓羅"
+    ],
+    "fight_id": 23,
+    "duration_ms": 1132999,
+    "clear_dt_ms": 1795704851564,
+    "jobs": {
+      "浮米@泰坦": "Scholar",
+      "冥淵殞落之王@伊弗利特": "DarkKnight",
+      "Souru@利維坦": "Reaper",
+      "甜甜的小仙女@巴哈姆特": "Samurai",
+      "Levia炭@利維坦": "Warrior",
+      "Flag@伊弗利特": "BlackMage",
+      "Nemo捏摸@利維坦": "Sage",
+      "阿曼妮西斯@迦樓羅": "Dancer"
+    }
+  },
+  {
+    "code": "hfWC31y7r9jkAG26",
+    "title": "絕伊甸1126",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "落葉丸@迦樓羅",
+      "高手貓騎士@迦樓羅",
+      "光之騎空士@泰坦",
+      "是瑞奇阿@迦樓羅",
+      "真香@迦樓羅",
+      "布丁@利維坦",
+      "霖ing@迦樓羅",
+      "逢魔時王@迦樓羅"
+    ],
+    "fight_id": 5,
+    "duration_ms": 1124058,
+    "clear_dt_ms": 1795703537950,
+    "jobs": {
+      "落葉丸@迦樓羅": "Scholar",
+      "高手貓騎士@迦樓羅": "Monk",
+      "光之騎空士@泰坦": "Paladin",
+      "是瑞奇阿@迦樓羅": "Samurai",
+      "真香@迦樓羅": "DarkKnight",
+      "布丁@利維坦": "Bard",
+      "霖ing@迦樓羅": "Astrologian",
+      "逢魔時王@迦樓羅": "Pictomancer"
+    }
+  },
+  {
+    "code": "jz2R4NnmYq6ZaDVv",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "Yze@伊弗利特",
+      "蹲蹲dun@迦樓羅",
+      "哈基de@利維坦",
+      "水果糖@奧汀",
+      "月見冰@奧汀",
+      "Mohna@巴哈姆特",
+      "桐生茉優@利維坦",
+      "神秘夾克姐姐@迦樓羅"
+    ],
+    "fight_id": 2,
+    "duration_ms": 1126599,
+    "clear_dt_ms": 1795700472526,
+    "jobs": {
+      "Yze@伊弗利特": "Sage",
+      "蹲蹲dun@迦樓羅": "Dragoon",
+      "哈基de@利維坦": "Bard",
+      "水果糖@奧汀": "Paladin",
+      "月見冰@奧汀": "WhiteMage",
+      "Mohna@巴哈姆特": "Reaper",
+      "桐生茉優@利維坦": "Warrior",
+      "神秘夾克姐姐@迦樓羅": "BlackMage"
+    }
   }
 ]
