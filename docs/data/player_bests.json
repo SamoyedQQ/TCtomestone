@@ -462886,5 +462886,41 @@
     "timestamp_ms": 1796234597859,
     "duration_ms": 0,
     "phase_reached": 2
+  },
+  "緋櫻@伊弗利特:1079:_wipe": {
+    "name": "緋櫻",
+    "server": "伊弗利特",
+    "encounter_id": 1079,
+    "encounter": "Fatebreaker",
+    "is_clear": false,
+    "boss_hp_pct": 94.32,
+    "rdps": 0.0,
+    "adps": 0.0,
+    "parse_pct": 0.0,
+    "job": "Paladin",
+    "char_id": 1000174,
+    "report_code": "TwrmAYcVkN1BMLGF",
+    "fight_id": 51,
+    "timestamp_ms": 1792184962714,
+    "duration_ms": 0,
+    "phase_reached": 1
+  },
+  "小桶醬油@迦樓羅:1079:_wipe": {
+    "name": "小桶醬油",
+    "server": "迦樓羅",
+    "encounter_id": 1079,
+    "encounter": "Fatebreaker",
+    "is_clear": false,
+    "boss_hp_pct": 94.32,
+    "rdps": 0.0,
+    "adps": 0.0,
+    "parse_pct": 0.0,
+    "job": "Pictomancer",
+    "char_id": 1000532,
+    "report_code": "TwrmAYcVkN1BMLGF",
+    "fight_id": 51,
+    "timestamp_ms": 1792184962714,
+    "duration_ms": 0,
+    "phase_reached": 1
   }
 }
