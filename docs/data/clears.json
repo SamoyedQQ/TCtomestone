@@ -147658,5 +147658,117 @@
       "幽眠@泰坦": "Dancer",
       "Cianmo@泰坦": "Summoner"
     }
+  },
+  {
+    "code": "xcyd8WFt7qPbZaKJ",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "Nepnep@利維坦",
+      "柳如烟@伊弗利特",
+      "Shano@泰坦",
+      "Jerky@迦樓羅",
+      "阿熏@泰坦",
+      "氰蘋果@鳳凰",
+      "町田@鳳凰",
+      "Wqw@利維坦"
+    ],
+    "fight_id": 99,
+    "duration_ms": 1079141,
+    "clear_dt_ms": 1796238049775,
+    "jobs": {
+      "Nepnep@利維坦": "BlackMage",
+      "柳如烟@伊弗利特": "Monk",
+      "Shano@泰坦": "Gunbreaker",
+      "Jerky@迦樓羅": "Pictomancer",
+      "阿熏@泰坦": "Warrior",
+      "氰蘋果@鳳凰": "Machinist",
+      "町田@鳳凰": "Scholar",
+      "Wqw@利維坦": "Sage"
+    }
+  },
+  {
+    "code": "r6nLhK9yBHq7C3DQ",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "香菜白肉鍋@鳳凰",
+      "搭口蛋@迦樓羅",
+      "桑尼巧克力鍋@鳳凰",
+      "喀什米爾貓貓@迦樓羅",
+      "親愛的哈尼@鳳凰",
+      "沁月紗@伊弗利特",
+      "溟太子烏龍@伊弗利特",
+      "傑夫垢垢@伊弗利特"
+    ],
+    "fight_id": 2,
+    "duration_ms": 839288,
+    "clear_dt_ms": 1796221761918,
+    "jobs": {
+      "香菜白肉鍋@鳳凰": "Summoner",
+      "搭口蛋@迦樓羅": "Astrologian",
+      "桑尼巧克力鍋@鳳凰": "Warrior",
+      "喀什米爾貓貓@迦樓羅": "Dancer",
+      "親愛的哈尼@鳳凰": "Ninja",
+      "沁月紗@伊弗利特": "Pictomancer",
+      "溟太子烏龍@伊弗利特": "Paladin",
+      "傑夫垢垢@伊弗利特": "Sage"
+    }
+  },
+  {
+    "code": "r6nLhK9yBHq7C3DQ",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "香菜白肉鍋@鳳凰",
+      "搭口蛋@迦樓羅",
+      "桑尼巧克力鍋@鳳凰",
+      "喀什米爾貓貓@迦樓羅",
+      "親愛的哈尼@鳳凰",
+      "沁月紗@伊弗利特",
+      "溟太子烏龍@伊弗利特",
+      "傑夫垢垢@伊弗利特"
+    ],
+    "fight_id": 3,
+    "duration_ms": 843747,
+    "clear_dt_ms": 1796223107905,
+    "jobs": {
+      "香菜白肉鍋@鳳凰": "Summoner",
+      "搭口蛋@迦樓羅": "Astrologian",
+      "桑尼巧克力鍋@鳳凰": "Warrior",
+      "喀什米爾貓貓@迦樓羅": "Dancer",
+      "親愛的哈尼@鳳凰": "Ninja",
+      "沁月紗@伊弗利特": "Pictomancer",
+      "溟太子烏龍@伊弗利特": "Paladin",
+      "傑夫垢垢@伊弗利特": "Sage"
+    }
+  },
+  {
+    "code": "r6nLhK9yBHq7C3DQ",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "香菜白肉鍋@鳳凰",
+      "搭口蛋@迦樓羅",
+      "桑尼巧克力鍋@鳳凰",
+      "喀什米爾貓貓@迦樓羅",
+      "親愛的哈尼@鳳凰",
+      "沁月紗@伊弗利特",
+      "溟太子烏龍@伊弗利特",
+      "傑夫垢垢@伊弗利特"
+    ],
+    "fight_id": 8,
+    "duration_ms": 855508,
+    "clear_dt_ms": 1796226298905,
+    "jobs": {
+      "香菜白肉鍋@鳳凰": "Summoner",
+      "搭口蛋@迦樓羅": "Astrologian",
+      "桑尼巧克力鍋@鳳凰": "Warrior",
+      "喀什米爾貓貓@迦樓羅": "Dancer",
+      "親愛的哈尼@鳳凰": "Ninja",
+      "沁月紗@伊弗利特": "Pictomancer",
+      "溟太子烏龍@伊弗利特": "Paladin",
+      "傑夫垢垢@伊弗利特": "Sage"
+    }
   }
 ]
