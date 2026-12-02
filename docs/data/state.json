@@ -1,20 +1,20 @@
 {
   "history": {
     "65": {
-      "cursor_at_ms": 1788998400000,
-      "cursor_at_iso": "2026-09-10 00:00 UTC",
+      "cursor_at_ms": 1790553600000,
+      "cursor_at_iso": "2026-09-28 00:00 UTC",
       "wraps": 387
     },
     "59": {
-      "cursor_at_ms": 1774828800000,
-      "cursor_at_iso": "2026-03-30 00:00 UTC",
+      "cursor_at_ms": 1776384000000,
+      "cursor_at_iso": "2026-04-17 00:00 UTC",
       "wraps": 383
     },
     "62": {
-      "cursor_at_ms": 1784764800000,
-      "cursor_at_iso": "2026-07-23 00:00 UTC",
+      "cursor_at_ms": 1786320000000,
+      "cursor_at_iso": "2026-08-10 00:00 UTC",
       "wraps": 381
     }
   },
-  "last_run_at_iso": "2026-12-02T15:08:24Z"
+  "last_run_at_iso": "2026-12-02T17:07:19Z"
 }

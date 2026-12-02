@@ -147182,5 +147182,257 @@
       "宸仔@伊弗利特": "Warrior",
       "魏娜格隨@奧汀": "Bard"
     }
+  },
+  {
+    "code": "KzJCrfFqVw8kt1YL",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "灛@奧汀",
+      "烏爾加特林@泰坦",
+      "標@泰坦",
+      "南瓜瓜@迦樓羅",
+      "是伍陸@鳳凰",
+      "河玟@利維坦",
+      "Lunsix@泰坦",
+      "兔兔兔兔兔兔@泰坦"
+    ],
+    "fight_id": 3,
+    "duration_ms": 1092017,
+    "clear_dt_ms": 1796218929952,
+    "jobs": {
+      "灛@奧汀": "Pictomancer",
+      "烏爾加特林@泰坦": "Dancer",
+      "標@泰坦": "Reaper",
+      "南瓜瓜@迦樓羅": "Dragoon",
+      "是伍陸@鳳凰": "Paladin",
+      "河玟@利維坦": "Sage",
+      "Lunsix@泰坦": "Warrior",
+      "兔兔兔兔兔兔@泰坦": "Astrologian"
+    }
+  },
+  {
+    "code": "KzJCrfFqVw8kt1YL",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "烏爾加特林@泰坦",
+      "標@泰坦",
+      "南瓜瓜@迦樓羅",
+      "是伍陸@鳳凰",
+      "河玟@利維坦",
+      "Lunsix@泰坦",
+      "兔兔兔兔兔兔@泰坦",
+      "灛@奧汀"
+    ],
+    "fight_id": 6,
+    "duration_ms": 1094922,
+    "clear_dt_ms": 1796223989660,
+    "jobs": {
+      "烏爾加特林@泰坦": "Dancer",
+      "標@泰坦": "Reaper",
+      "南瓜瓜@迦樓羅": "Dragoon",
+      "是伍陸@鳳凰": "Paladin",
+      "河玟@利維坦": "Sage",
+      "Lunsix@泰坦": "Warrior",
+      "兔兔兔兔兔兔@泰坦": "Astrologian",
+      "灛@奧汀": "Summoner"
+    }
+  },
+  {
+    "code": "pzk9aY7TmcxXJvbw",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "溼戀陣線聯盟@巴哈姆特",
+      "Baki@伊弗利特",
+      "曉春日和@利維坦",
+      "Vieg@伊弗利特",
+      "雪的天冬@迦樓羅",
+      "羽丶@巴哈姆特",
+      "夜羽o@迦樓羅",
+      "Leia@巴哈姆特"
+    ],
+    "fight_id": 11,
+    "duration_ms": 947153,
+    "clear_dt_ms": 1796222119721,
+    "jobs": {
+      "溼戀陣線聯盟@巴哈姆特": "Gunbreaker",
+      "Baki@伊弗利特": "Ninja",
+      "曉春日和@利維坦": "Astrologian",
+      "Vieg@伊弗利特": "BlackMage",
+      "雪的天冬@迦樓羅": "Warrior",
+      "羽丶@巴哈姆特": "Dancer",
+      "夜羽o@迦樓羅": "Samurai",
+      "Leia@巴哈姆特": "Sage"
+    }
+  },
+  {
+    "code": "hCJ7m18wFgyLPDYX",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "阿瑪jaja@伊弗利特",
+      "酸辣海鮮河粉@伊弗利特",
+      "週一藍@迦樓羅",
+      "碧卡拉@伊弗利特",
+      "爆肌無限破@巴哈姆特",
+      "降幡海獺@巴哈姆特",
+      "Msizy@伊弗利特",
+      "霧鈴uwu@伊弗利特"
+    ],
+    "fight_id": 9,
+    "duration_ms": 968110,
+    "clear_dt_ms": 1796223821803,
+    "jobs": {
+      "阿瑪jaja@伊弗利特": "Bard",
+      "酸辣海鮮河粉@伊弗利特": "Sage",
+      "週一藍@迦樓羅": "Dancer",
+      "碧卡拉@伊弗利特": "BlackMage",
+      "爆肌無限破@巴哈姆特": "DarkKnight",
+      "降幡海獺@巴哈姆特": "WhiteMage",
+      "Msizy@伊弗利特": "Samurai",
+      "霧鈴uwu@伊弗利特": "Paladin"
+    }
+  },
+  {
+    "code": "FBmhZ92AbXwnK3R4",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "暗黑騎士亞克@鳳凰",
+      "索禔@泰坦",
+      "善宇@利維坦",
+      "須毛的故事@伊弗利特",
+      "詰枝@泰坦",
+      "歐歐扣@泰坦",
+      "尼亞路路@利維坦",
+      "暖天氣@利維坦"
+    ],
+    "fight_id": 2,
+    "duration_ms": 958309,
+    "clear_dt_ms": 1796217615265,
+    "jobs": {
+      "暗黑騎士亞克@鳳凰": "DarkKnight",
+      "索禔@泰坦": "Scholar",
+      "善宇@利維坦": "Dancer",
+      "須毛的故事@伊弗利特": "Samurai",
+      "詰枝@泰坦": "BlackMage",
+      "歐歐扣@泰坦": "WhiteMage",
+      "尼亞路路@利維坦": "Gunbreaker",
+      "暖天氣@利維坦": "Monk"
+    }
+  },
+  {
+    "code": "FBmhZ92AbXwnK3R4",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "暗黑騎士亞克@鳳凰",
+      "索禔@泰坦",
+      "善宇@利維坦",
+      "須毛的故事@伊弗利特",
+      "詰枝@泰坦",
+      "歐歐扣@泰坦",
+      "尼亞路路@利維坦",
+      "暖天氣@利維坦"
+    ],
+    "fight_id": 3,
+    "duration_ms": 967180,
+    "clear_dt_ms": 1796218679448,
+    "jobs": {
+      "暗黑騎士亞克@鳳凰": "DarkKnight",
+      "索禔@泰坦": "Scholar",
+      "善宇@利維坦": "Dancer",
+      "須毛的故事@伊弗利特": "Samurai",
+      "詰枝@泰坦": "BlackMage",
+      "歐歐扣@泰坦": "WhiteMage",
+      "尼亞路路@利維坦": "Gunbreaker",
+      "暖天氣@利維坦": "Monk"
+    }
+  },
+  {
+    "code": "FBmhZ92AbXwnK3R4",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "暗黑騎士亞克@鳳凰",
+      "索禔@泰坦",
+      "善宇@利維坦",
+      "須毛的故事@伊弗利特",
+      "詰枝@泰坦",
+      "歐歐扣@泰坦",
+      "尼亞路路@利維坦",
+      "暖天氣@利維坦"
+    ],
+    "fight_id": 10,
+    "duration_ms": 951367,
+    "clear_dt_ms": 1796221208306,
+    "jobs": {
+      "暗黑騎士亞克@鳳凰": "DarkKnight",
+      "索禔@泰坦": "Scholar",
+      "善宇@利維坦": "Dancer",
+      "須毛的故事@伊弗利特": "Samurai",
+      "詰枝@泰坦": "BlackMage",
+      "歐歐扣@泰坦": "WhiteMage",
+      "尼亞路路@利維坦": "Gunbreaker",
+      "暖天氣@利維坦": "Dragoon"
+    }
+  },
+  {
+    "code": "Y1QzxKhm2tF4dR67",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "大杯冰紅茶@巴哈姆特",
+      "瀾依嬋@巴哈姆特",
+      "麥根沙士@巴哈姆特",
+      "夜色餘燼@巴哈姆特",
+      "特別弱@巴哈姆特",
+      "榎本香菇@巴哈姆特",
+      "神月舞@巴哈姆特",
+      "隼@巴哈姆特"
+    ],
+    "fight_id": 1,
+    "duration_ms": 983119,
+    "clear_dt_ms": 1796221798443,
+    "jobs": {
+      "大杯冰紅茶@巴哈姆特": "Warrior",
+      "瀾依嬋@巴哈姆特": "WhiteMage",
+      "麥根沙士@巴哈姆特": "Monk",
+      "夜色餘燼@巴哈姆特": "Pictomancer",
+      "特別弱@巴哈姆特": "Sage",
+      "榎本香菇@巴哈姆特": "Paladin",
+      "神月舞@巴哈姆特": "Dancer",
+      "隼@巴哈姆特": "Samurai"
+    }
+  },
+  {
+    "code": "Y1QzxKhm2tF4dR67",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "大杯冰紅茶@巴哈姆特",
+      "瀾依嬋@巴哈姆特",
+      "麥根沙士@巴哈姆特",
+      "夜色餘燼@巴哈姆特",
+      "特別弱@巴哈姆特",
+      "榎本香菇@巴哈姆特",
+      "神月舞@巴哈姆特",
+      "隼@巴哈姆特"
+    ],
+    "fight_id": 5,
+    "duration_ms": 978741,
+    "clear_dt_ms": 1796223612759,
+    "jobs": {
+      "大杯冰紅茶@巴哈姆特": "Warrior",
+      "瀾依嬋@巴哈姆特": "WhiteMage",
+      "麥根沙士@巴哈姆特": "Monk",
+      "夜色餘燼@巴哈姆特": "Pictomancer",
+      "特別弱@巴哈姆特": "Sage",
+      "榎本香菇@巴哈姆特": "Paladin",
+      "神月舞@巴哈姆特": "Dancer",
+      "隼@巴哈姆特": "Samurai"
+    }
   }
 ]
