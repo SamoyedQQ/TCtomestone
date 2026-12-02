@@ -147016,5 +147016,33 @@
       "花纓@鳳凰": "Astrologian",
       "Maplet@鳳凰": "Ninja"
     }
+  },
+  {
+    "code": "843G1fYpK9jwdPkL",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "Nepnep@利維坦",
+      "Diaulo@迦樓羅",
+      "米米莉@奧汀",
+      "Acedia@泰坦",
+      "標@泰坦",
+      "明日的希望@迦樓羅",
+      "氰蘋果@鳳凰",
+      "町田@鳳凰"
+    ],
+    "fight_id": 6,
+    "duration_ms": 1074100,
+    "clear_dt_ms": 1796198560976,
+    "jobs": {
+      "Nepnep@利維坦": "BlackMage",
+      "Diaulo@迦樓羅": "Samurai",
+      "米米莉@奧汀": "WhiteMage",
+      "Acedia@泰坦": "Gunbreaker",
+      "標@泰坦": "Dragoon",
+      "明日的希望@迦樓羅": "Warrior",
+      "氰蘋果@鳳凰": "Machinist",
+      "町田@鳳凰": "Scholar"
+    }
   }
 ]
