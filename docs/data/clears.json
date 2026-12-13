@@ -148442,5 +148442,285 @@
       "阿公穿肚兜跑@利維坦": "Pictomancer",
       "昇昇owo@巴哈姆特": "WhiteMage"
     }
+  },
+  {
+    "code": "hBW1GvMZyPH8zNkV",
+    "title": "Futures Rewritten",
+    "encounter": "Futures Rewritten",
+    "players": [
+      "郭小皮@迦樓羅",
+      "奏天@巴哈姆特",
+      "芋泥歌劇院@伊弗利特",
+      "艾拉妮亞@巴哈姆特",
+      "秋夜an@泰坦",
+      "千御@伊弗利特",
+      "星夜幻影@泰坦",
+      "小宇宇@泰坦"
+    ],
+    "fight_id": 18,
+    "duration_ms": 1122982,
+    "clear_dt_ms": 1797178468091,
+    "jobs": {
+      "郭小皮@迦樓羅": "Scholar",
+      "奏天@巴哈姆特": "Bard",
+      "芋泥歌劇院@伊弗利特": "Pictomancer",
+      "艾拉妮亞@巴哈姆特": "Paladin",
+      "秋夜an@泰坦": "Astrologian",
+      "千御@伊弗利特": "Samurai",
+      "星夜幻影@泰坦": "Dragoon",
+      "小宇宇@泰坦": "DarkKnight"
+    }
+  },
+  {
+    "code": "hHqn4wVKRDMdXTp2",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "Hohe@鳳凰",
+      "雪天使咪妮@鳳凰",
+      "Raika@利維坦",
+      "永夜@迦樓羅",
+      "蕭詫@泰坦",
+      "Nu@利維坦",
+      "Aiddo@利維坦",
+      "雁月@利維坦"
+    ],
+    "fight_id": 7,
+    "duration_ms": 1122870,
+    "clear_dt_ms": 1797180749044,
+    "jobs": {
+      "Hohe@鳳凰": "Pictomancer",
+      "雪天使咪妮@鳳凰": "Dragoon",
+      "Raika@利維坦": "WhiteMage",
+      "永夜@迦樓羅": "Warrior",
+      "蕭詫@泰坦": "Paladin",
+      "Nu@利維坦": "Dancer",
+      "Aiddo@利維坦": "Sage",
+      "雁月@利維坦": "Monk"
+    }
+  },
+  {
+    "code": "jrYk43qd6HGWAtCz",
+    "title": "Futures Rewritten",
+    "encounter": "Futures Rewritten",
+    "players": [
+      "麝月四時@利維坦",
+      "懶藍@巴哈姆特",
+      "Nicklz@巴哈姆特",
+      "琅晞@利維坦",
+      "飛雷虛@鳳凰",
+      "Sealcy@迦樓羅",
+      "音異白無@迦樓羅",
+      "氵每豸勺火宣@利維坦"
+    ],
+    "fight_id": 14,
+    "duration_ms": 1122832,
+    "clear_dt_ms": 1797177245665,
+    "jobs": {
+      "麝月四時@利維坦": "Paladin",
+      "懶藍@巴哈姆特": "Dancer",
+      "Nicklz@巴哈姆特": "Dragoon",
+      "琅晞@利維坦": "Astrologian",
+      "飛雷虛@鳳凰": "Ninja",
+      "Sealcy@迦樓羅": "Scholar",
+      "音異白無@迦樓羅": "DarkKnight",
+      "氵每豸勺火宣@利維坦": "Pictomancer"
+    }
+  },
+  {
+    "code": "vXF7HwpqMTBYGy48",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "速度人終結者@鳳凰",
+      "明日的希望@迦樓羅",
+      "殺非螺絲粉@巴哈姆特",
+      "腐慰人心@巴哈姆特",
+      "Seven宇@奧汀",
+      "紙本@泰坦",
+      "Aimbao@奧汀",
+      "花無十一日紅@迦樓羅"
+    ],
+    "fight_id": 3,
+    "duration_ms": 954914,
+    "clear_dt_ms": 1797184141996,
+    "jobs": {
+      "速度人終結者@鳳凰": "Pictomancer",
+      "明日的希望@迦樓羅": "Machinist",
+      "殺非螺絲粉@巴哈姆特": "Sage",
+      "腐慰人心@巴哈姆特": "DarkKnight",
+      "Seven宇@奧汀": "Paladin",
+      "紙本@泰坦": "WhiteMage",
+      "Aimbao@奧汀": "Ninja",
+      "花無十一日紅@迦樓羅": "Monk"
+    }
+  },
+  {
+    "code": "XMNJ7kVBr14yvgGY",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "電漿衝鋒槍@奧汀",
+      "Yanjan@伊弗利特",
+      "椒麻雞@巴哈姆特",
+      "Rejack@迦樓羅",
+      "玖玖@迦樓羅",
+      "伊埃蘇@迦樓羅",
+      "Remmmm@鳳凰",
+      "Neso@利維坦"
+    ],
+    "fight_id": 10,
+    "duration_ms": 1084851,
+    "clear_dt_ms": 1797183258555,
+    "jobs": {
+      "電漿衝鋒槍@奧汀": "DarkKnight",
+      "Yanjan@伊弗利特": "WhiteMage",
+      "椒麻雞@巴哈姆特": "Dragoon",
+      "Rejack@迦樓羅": "Scholar",
+      "玖玖@迦樓羅": "BlackMage",
+      "伊埃蘇@迦樓羅": "Monk",
+      "Remmmm@鳳凰": "Warrior",
+      "Neso@利維坦": "Machinist"
+    }
+  },
+  {
+    "code": "yLqQca9v7XBkjHFx",
+    "title": "Ultimates (Legacy)",
+    "encounter": "The Epic of Alexander",
+    "players": [
+      "Wirewe@泰坦",
+      "超導呼@伊弗利特",
+      "似雨如夢@泰坦",
+      "一逼鴉鴉@泰坦",
+      "兔兔兔兔兔兔@泰坦",
+      "里奇夕賀@泰坦",
+      "給嫩勾@伊弗利特",
+      "半顆奇異鳥@泰坦"
+    ],
+    "fight_id": 20,
+    "duration_ms": 920075,
+    "clear_dt_ms": 1797180772593,
+    "jobs": {
+      "Wirewe@泰坦": "BlackMage",
+      "超導呼@伊弗利特": "DarkKnight",
+      "似雨如夢@泰坦": "Ninja",
+      "一逼鴉鴉@泰坦": "Dancer",
+      "兔兔兔兔兔兔@泰坦": "Sage",
+      "里奇夕賀@泰坦": "Paladin",
+      "給嫩勾@伊弗利特": "Pictomancer",
+      "半顆奇異鳥@泰坦": "Scholar"
+    }
+  },
+  {
+    "code": "zRghrbqHaPAwFv2j",
+    "title": "Ultimates (Legacy)",
+    "encounter": "The Omega Protocol",
+    "players": [
+      "舞川奈富子@奧汀",
+      "Ix整點薯條@鳳凰",
+      "Kupo@泰坦",
+      "Bei@伊弗利特",
+      "浮米@泰坦",
+      "小紅葉@泰坦",
+      "Nutz@泰坦",
+      "是又怎樣@奧汀"
+    ],
+    "fight_id": 4,
+    "duration_ms": 1131932,
+    "clear_dt_ms": 1797179850984,
+    "jobs": {
+      "舞川奈富子@奧汀": "Pictomancer",
+      "Ix整點薯條@鳳凰": "Samurai",
+      "Kupo@泰坦": "Warrior",
+      "Bei@伊弗利特": "Dancer",
+      "浮米@泰坦": "Scholar",
+      "小紅葉@泰坦": "WhiteMage",
+      "Nutz@泰坦": "Paladin",
+      "是又怎樣@奧汀": "Ninja"
+    }
+  },
+  {
+    "code": "6w98ZCmz1Vp2NkPT",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "梨花雨@迦樓羅",
+      "不龜路@鳳凰",
+      "原諒的勇者@泰坦",
+      "城南@巴哈姆特",
+      "阿爾貝隆@奧汀",
+      "慎真@利維坦",
+      "伊妲祖瑪@奧汀",
+      "Cipher@奧汀"
+    ],
+    "fight_id": 19,
+    "duration_ms": 853513,
+    "clear_dt_ms": 1797178025307,
+    "jobs": {
+      "梨花雨@迦樓羅": "Dragoon",
+      "不龜路@鳳凰": "BlackMage",
+      "原諒的勇者@泰坦": "Dancer",
+      "城南@巴哈姆特": "RedMage",
+      "阿爾貝隆@奧汀": "Warrior",
+      "慎真@利維坦": "Sage",
+      "伊妲祖瑪@奧汀": "WhiteMage",
+      "Cipher@奧汀": "Paladin"
+    }
+  },
+  {
+    "code": "M6nZyTBWPb9Kp3VX",
+    "title": "AAC Light-Heavyweight",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "是瑞奇阿@迦樓羅",
+      "殤魂@奧汀",
+      "芙·妮瓦莎@迦樓羅",
+      "嚕咪@鳳凰",
+      "天音x@巴哈姆特",
+      "Kuu@巴哈姆特",
+      "真塔瑪德劍@巴哈姆特",
+      "小蜘蛛@利維坦"
+    ],
+    "fight_id": 104,
+    "duration_ms": 1121812,
+    "clear_dt_ms": 1796385453404,
+    "jobs": {
+      "是瑞奇阿@迦樓羅": "Samurai",
+      "殤魂@奧汀": "Pictomancer",
+      "芙·妮瓦莎@迦樓羅": "DarkKnight",
+      "嚕咪@鳳凰": "Scholar",
+      "天音x@巴哈姆特": "Paladin",
+      "Kuu@巴哈姆特": "Viper",
+      "真塔瑪德劍@巴哈姆特": "Bard",
+      "小蜘蛛@利維坦": "Astrologian"
+    }
+  },
+  {
+    "code": "M6nZyTBWPb9Kp3VX",
+    "title": "AAC Light-Heavyweight",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "浣恩特@利維坦",
+      "良女易悲@伊弗利特",
+      "抹茶ouo@迦樓羅",
+      "肥滋滋@迦樓羅",
+      "卡丁醇@利維坦",
+      "真香@迦樓羅",
+      "皮咖@鳳凰",
+      "小蜘蛛@利維坦"
+    ],
+    "fight_id": 126,
+    "duration_ms": 1114171,
+    "clear_dt_ms": 1796561309098,
+    "jobs": {
+      "浣恩特@利維坦": "Scholar",
+      "良女易悲@伊弗利特": "Bard",
+      "抹茶ouo@迦樓羅": "Pictomancer",
+      "肥滋滋@迦樓羅": "Ninja",
+      "卡丁醇@利維坦": "Paladin",
+      "真香@迦樓羅": "DarkKnight",
+      "皮咖@鳳凰": "Samurai",
+      "小蜘蛛@利維坦": "Astrologian"
+    }
   }
 ]
