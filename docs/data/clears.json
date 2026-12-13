@@ -148722,5 +148722,33 @@
       "皮咖@鳳凰": "Samurai",
       "小蜘蛛@利維坦": "Astrologian"
     }
+  },
+  {
+    "code": "XYLg8xqWkT2vaJ9K",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "秋柚嫣姬@巴哈姆特",
+      "魏娜格隨@奧汀",
+      "逢魔時王@迦樓羅",
+      "昇昇owo@巴哈姆特",
+      "Natsum@奧汀",
+      "Flaich@泰坦",
+      "璐琋@泰坦",
+      "Linsh@泰坦"
+    ],
+    "fight_id": 1,
+    "duration_ms": 851626,
+    "clear_dt_ms": 1797184994788,
+    "jobs": {
+      "秋柚嫣姬@巴哈姆特": "Warrior",
+      "魏娜格隨@奧汀": "Ninja",
+      "逢魔時王@迦樓羅": "Summoner",
+      "昇昇owo@巴哈姆特": "WhiteMage",
+      "Natsum@奧汀": "Paladin",
+      "Flaich@泰坦": "Dragoon",
+      "璐琋@泰坦": "Dancer",
+      "Linsh@泰坦": "Sage"
+    }
   }
 ]
