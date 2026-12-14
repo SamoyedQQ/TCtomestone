@@ -148806,5 +148806,89 @@
       "Hitomi@奧汀": "Scholar",
       "雲浪丨遊軒轅@鳳凰": "Machinist"
     }
+  },
+  {
+    "code": "QkZ7KPwyCqLNmTGW",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "Dubee@巴哈姆特",
+      "Choco@鳳凰",
+      "舞川奈富子@奧汀",
+      "神影依@巴哈姆特",
+      "香蕉大濕@伊弗利特",
+      "Seckil@奧汀",
+      "Koro@奧汀",
+      "維克·派金克@奧汀"
+    ],
+    "fight_id": 243,
+    "duration_ms": 1099666,
+    "clear_dt_ms": 1795602481180,
+    "jobs": {
+      "Dubee@巴哈姆特": "Paladin",
+      "Choco@鳳凰": "DarkKnight",
+      "舞川奈富子@奧汀": "Dancer",
+      "神影依@巴哈姆特": "Pictomancer",
+      "香蕉大濕@伊弗利特": "Monk",
+      "Seckil@奧汀": "Scholar",
+      "Koro@奧汀": "Astrologian",
+      "維克·派金克@奧汀": "Samurai"
+    }
+  },
+  {
+    "code": "QkZ7KPwyCqLNmTGW",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "五體不滿足@泰坦",
+      "咕噠咕噠@巴哈姆特",
+      "Seira@利維坦",
+      "葛萊芬多多@迦樓羅",
+      "香蕉大濕@伊弗利特",
+      "叉燒蘋果派@巴哈姆特",
+      "燉牛肉超好吃@奧汀",
+      "莉可@鳳凰"
+    ],
+    "fight_id": 316,
+    "duration_ms": 1094504,
+    "clear_dt_ms": 1795786089376,
+    "jobs": {
+      "五體不滿足@泰坦": "Warrior",
+      "咕噠咕噠@巴哈姆特": "Pictomancer",
+      "Seira@利維坦": "Machinist",
+      "葛萊芬多多@迦樓羅": "Sage",
+      "香蕉大濕@伊弗利特": "Monk",
+      "叉燒蘋果派@巴哈姆特": "Reaper",
+      "燉牛肉超好吃@奧汀": "Astrologian",
+      "莉可@鳳凰": "Paladin"
+    }
+  },
+  {
+    "code": "QMGgRZac3q8T2xPW",
+    "title": "1119",
+    "encounter": "Omega / Omega-M / Alpha Omega",
+    "players": [
+      "莫比@利維坦",
+      "倉掛可拉拉@迦樓羅",
+      "莫塔里小土豆@奧汀",
+      "海獅會寂寞@奧汀",
+      "Hitomi@奧汀",
+      "Natsum@奧汀",
+      "美花丸@奧汀",
+      "哈密瓜雪糕@奧汀"
+    ],
+    "fight_id": 160,
+    "duration_ms": 1132601,
+    "clear_dt_ms": 1795267005617,
+    "jobs": {
+      "莫比@利維坦": "Monk",
+      "倉掛可拉拉@迦樓羅": "BlackMage",
+      "莫塔里小土豆@奧汀": "Paladin",
+      "海獅會寂寞@奧汀": "WhiteMage",
+      "Hitomi@奧汀": "Scholar",
+      "Natsum@奧汀": "Bard",
+      "美花丸@奧汀": "Reaper",
+      "哈密瓜雪糕@奧汀": "Warrior"
+    }
   }
 ]
