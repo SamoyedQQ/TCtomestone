@@ -150654,5 +150654,33 @@
       "烏彌@伊弗利特": "BlackMage",
       "迪倫·奎因@泰坦": "Scholar"
     }
+  },
+  {
+    "code": "nBbMdvLyFJ7ZcYX9",
+    "title": "eyJkIjp7InN0eWxlIjp7ImNvbnRlbnQtYmctb3BhY2l0eSI6IjAifSwiY29sd2lkdGgiOnsiX2ktY2xhc3MiOiI5IiwiX2ktcmFu",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "艾斯帝尼安@巴哈姆特",
+      "喵小柒@鳳凰",
+      "千反田@鳳凰",
+      "冠老闆@利維坦",
+      "Equno@迦樓羅",
+      "Domirn@巴哈姆特",
+      "Ezzzzz@迦樓羅",
+      "薇妮寫詩@伊弗利特"
+    ],
+    "fight_id": 1,
+    "duration_ms": 1123584,
+    "clear_dt_ms": 1797274756616,
+    "jobs": {
+      "艾斯帝尼安@巴哈姆特": "Dragoon",
+      "喵小柒@鳳凰": "Sage",
+      "千反田@鳳凰": "Paladin",
+      "冠老闆@利維坦": "Viper",
+      "Equno@迦樓羅": "WhiteMage",
+      "Domirn@巴哈姆特": "Bard",
+      "Ezzzzz@迦樓羅": "Warrior",
+      "薇妮寫詩@伊弗利特": "BlackMage"
+    }
   }
 ]
