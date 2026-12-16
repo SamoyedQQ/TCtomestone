@@ -151718,5 +151718,33 @@
       "魈月@伊弗利特": "Scholar",
       "彌默@伊弗利特": "BlackMage"
     }
+  },
+  {
+    "code": "gRc3F1MVHA2GD6xW",
+    "title": "Ultimates (Legacy)",
+    "encounter": "The Epic of Alexander",
+    "players": [
+      "塔茲利@利維坦",
+      "Yuuji@伊弗利特",
+      "光之美少女@伊弗利特",
+      "吟遊詩德巴人@迦樓羅",
+      "Hsun@伊弗利特",
+      "果醬@奧汀",
+      "食指父輩里恩@利維坦",
+      "Oreo@奧汀"
+    ],
+    "fight_id": 9,
+    "duration_ms": 985147,
+    "clear_dt_ms": 1797356165527,
+    "jobs": {
+      "塔茲利@利維坦": "Dragoon",
+      "Yuuji@伊弗利特": "BlackMage",
+      "光之美少女@伊弗利特": "Paladin",
+      "吟遊詩德巴人@迦樓羅": "Bard",
+      "Hsun@伊弗利特": "DarkKnight",
+      "果醬@奧汀": "Samurai",
+      "食指父輩里恩@利維坦": "Sage",
+      "Oreo@奧汀": "WhiteMage"
+    }
   }
 ]
