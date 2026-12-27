@@ -156450,5 +156450,313 @@
       "李丁路哲@迦樓羅": "Samurai",
       "熊貓@利維坦": "Scholar"
     }
+  },
+  {
+    "code": "Ba8x7Np6fKrR9LMk",
+    "title": "Futures Rewritten",
+    "encounter": "Futures Rewritten",
+    "players": [
+      "吸貓貓@迦樓羅",
+      "肥滋滋@迦樓羅",
+      "巴隆@泰坦",
+      "紅點點@鳳凰",
+      "細粒細@奧汀",
+      "諾伊庫洛姆@迦樓羅",
+      "玖菜和子@奧汀",
+      "夏普柴柴@泰坦"
+    ],
+    "fight_id": 3,
+    "duration_ms": 1122404,
+    "clear_dt_ms": 1798366230528,
+    "jobs": {
+      "吸貓貓@迦樓羅": "Paladin",
+      "肥滋滋@迦樓羅": "Ninja",
+      "巴隆@泰坦": "Dragoon",
+      "紅點點@鳳凰": "Dancer",
+      "細粒細@奧汀": "Scholar",
+      "諾伊庫洛姆@迦樓羅": "Astrologian",
+      "玖菜和子@奧汀": "Warrior",
+      "夏普柴柴@泰坦": "BlackMage"
+    }
+  },
+  {
+    "code": "Jqw4gYBCKTVf2vh7",
+    "title": "Futures Rewritten",
+    "encounter": "Omega / Omega-M / Alpha Omega",
+    "players": [
+      "Benny@利維坦",
+      "歪尤尤@巴哈姆特",
+      "日式豬排@利維坦",
+      "特依內@鳳凰",
+      "星璐璐@迦樓羅",
+      "Soyo虧虧@利維坦",
+      "黑羽喵@鳳凰",
+      "莉可@鳳凰"
+    ],
+    "fight_id": 7,
+    "duration_ms": 1138761,
+    "clear_dt_ms": 1798365986486,
+    "jobs": {
+      "Benny@利維坦": "DarkKnight",
+      "歪尤尤@巴哈姆特": "BlackMage",
+      "日式豬排@利維坦": "Astrologian",
+      "特依內@鳳凰": "Samurai",
+      "星璐璐@迦樓羅": "Sage",
+      "Soyo虧虧@利維坦": "Ninja",
+      "黑羽喵@鳳凰": "Bard",
+      "莉可@鳳凰": "Paladin"
+    }
+  },
+  {
+    "code": "bV19FyLWNmXBYDTv",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Nael Deus Darnus / Bahamut Prime / Twintania",
+    "players": [
+      "Mokame@奧汀",
+      "夜響空@伊弗利特",
+      "輸出型奶媽@奧汀",
+      "Bbjj@奧汀",
+      "Sicnyz@奧汀",
+      "三文魚牛寶@伊弗利特",
+      "水dd滴@奧汀",
+      "清澈如水@鳳凰"
+    ],
+    "fight_id": 10,
+    "duration_ms": 1108868,
+    "clear_dt_ms": 1798361729029,
+    "jobs": {
+      "Mokame@奧汀": "Paladin",
+      "夜響空@伊弗利特": "Sage",
+      "輸出型奶媽@奧汀": "Scholar",
+      "Bbjj@奧汀": "Summoner",
+      "Sicnyz@奧汀": "Warrior",
+      "三文魚牛寶@伊弗利特": "Astrologian",
+      "水dd滴@奧汀": "Ninja",
+      "清澈如水@鳳凰": "Dancer"
+    }
+  },
+  {
+    "code": "bV19FyLWNmXBYDTv",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Nael Deus Darnus / Bahamut Prime / Twintania",
+    "players": [
+      "Mokame@奧汀",
+      "夜響空@伊弗利特",
+      "輸出型奶媽@奧汀",
+      "Bbjj@奧汀",
+      "Sicnyz@奧汀",
+      "三文魚牛寶@伊弗利特",
+      "水dd滴@奧汀",
+      "清澈如水@鳳凰"
+    ],
+    "fight_id": 13,
+    "duration_ms": 1036641,
+    "clear_dt_ms": 1798364993420,
+    "jobs": {
+      "Mokame@奧汀": "Paladin",
+      "夜響空@伊弗利特": "Sage",
+      "輸出型奶媽@奧汀": "Scholar",
+      "Bbjj@奧汀": "Summoner",
+      "Sicnyz@奧汀": "Warrior",
+      "三文魚牛寶@伊弗利特": "Astrologian",
+      "水dd滴@奧汀": "Ninja",
+      "清澈如水@鳳凰": "Dancer"
+    }
+  },
+  {
+    "code": "bV19FyLWNmXBYDTv",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Nael Deus Darnus / Bahamut Prime / Twintania",
+    "players": [
+      "Mokame@奧汀",
+      "夜響空@伊弗利特",
+      "輸出型奶媽@奧汀",
+      "Bbjj@奧汀",
+      "Sicnyz@奧汀",
+      "三文魚牛寶@伊弗利特",
+      "水dd滴@奧汀",
+      "清澈如水@鳳凰"
+    ],
+    "fight_id": 14,
+    "duration_ms": 1055496,
+    "clear_dt_ms": 1798366554315,
+    "jobs": {
+      "Mokame@奧汀": "Paladin",
+      "夜響空@伊弗利特": "Sage",
+      "輸出型奶媽@奧汀": "Scholar",
+      "Bbjj@奧汀": "Summoner",
+      "Sicnyz@奧汀": "Warrior",
+      "三文魚牛寶@伊弗利特": "Astrologian",
+      "水dd滴@奧汀": "Ninja",
+      "清澈如水@鳳凰": "Dancer"
+    }
+  },
+  {
+    "code": "HdbawFNQjY9X2ZkJ",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "熬夜威@鳳凰",
+      "馥瑪@伊弗利特",
+      "冰天使@迦樓羅",
+      "假旗jp@迦樓羅",
+      "煎餅@伊弗利特",
+      "Kabibo@鳳凰",
+      "十字薔薇@迦樓羅",
+      "睡睡威@鳳凰"
+    ],
+    "fight_id": 2,
+    "duration_ms": 955422,
+    "clear_dt_ms": 1798352837363,
+    "jobs": {
+      "熬夜威@鳳凰": "Paladin",
+      "馥瑪@伊弗利特": "Samurai",
+      "冰天使@迦樓羅": "Warrior",
+      "假旗jp@迦樓羅": "BlackMage",
+      "煎餅@伊弗利特": "Sage",
+      "Kabibo@鳳凰": "Astrologian",
+      "十字薔薇@迦樓羅": "Dragoon",
+      "睡睡威@鳳凰": "Dancer"
+    }
+  },
+  {
+    "code": "HdbawFNQjY9X2ZkJ",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "熬夜威@鳳凰",
+      "馥瑪@伊弗利特",
+      "冰天使@迦樓羅",
+      "假旗jp@迦樓羅",
+      "煎餅@伊弗利特",
+      "Kabibo@鳳凰",
+      "十字薔薇@迦樓羅",
+      "睡睡威@鳳凰"
+    ],
+    "fight_id": 5,
+    "duration_ms": 958291,
+    "clear_dt_ms": 1798354819469,
+    "jobs": {
+      "熬夜威@鳳凰": "Paladin",
+      "馥瑪@伊弗利特": "Samurai",
+      "冰天使@迦樓羅": "Warrior",
+      "假旗jp@迦樓羅": "BlackMage",
+      "煎餅@伊弗利特": "Sage",
+      "Kabibo@鳳凰": "Astrologian",
+      "十字薔薇@迦樓羅": "Dragoon",
+      "睡睡威@鳳凰": "Dancer"
+    }
+  },
+  {
+    "code": "HdbawFNQjY9X2ZkJ",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "熬夜威@鳳凰",
+      "馥瑪@伊弗利特",
+      "冰天使@迦樓羅",
+      "假旗jp@迦樓羅",
+      "煎餅@伊弗利特",
+      "Kabibo@鳳凰",
+      "十字薔薇@迦樓羅",
+      "睡睡威@鳳凰"
+    ],
+    "fight_id": 7,
+    "duration_ms": 957124,
+    "clear_dt_ms": 1798356422126,
+    "jobs": {
+      "熬夜威@鳳凰": "Paladin",
+      "馥瑪@伊弗利特": "Samurai",
+      "冰天使@迦樓羅": "Warrior",
+      "假旗jp@迦樓羅": "BlackMage",
+      "煎餅@伊弗利特": "Sage",
+      "Kabibo@鳳凰": "Astrologian",
+      "十字薔薇@迦樓羅": "Dragoon",
+      "睡睡威@鳳凰": "Dancer"
+    }
+  },
+  {
+    "code": "HdbawFNQjY9X2ZkJ",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "熬夜威@鳳凰",
+      "馥瑪@伊弗利特",
+      "冰天使@迦樓羅",
+      "假旗jp@迦樓羅",
+      "煎餅@伊弗利特",
+      "Kabibo@鳳凰",
+      "十字薔薇@迦樓羅",
+      "睡睡威@鳳凰"
+    ],
+    "fight_id": 12,
+    "duration_ms": 949386,
+    "clear_dt_ms": 1798359270589,
+    "jobs": {
+      "熬夜威@鳳凰": "Paladin",
+      "馥瑪@伊弗利特": "Samurai",
+      "冰天使@迦樓羅": "Warrior",
+      "假旗jp@迦樓羅": "BlackMage",
+      "煎餅@伊弗利特": "Sage",
+      "Kabibo@鳳凰": "Astrologian",
+      "十字薔薇@迦樓羅": "Dragoon",
+      "睡睡威@鳳凰": "Dancer"
+    }
+  },
+  {
+    "code": "HdbawFNQjY9X2ZkJ",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "熬夜威@鳳凰",
+      "馥瑪@伊弗利特",
+      "冰天使@迦樓羅",
+      "假旗jp@迦樓羅",
+      "煎餅@伊弗利特",
+      "Kabibo@鳳凰",
+      "十字薔薇@迦樓羅",
+      "睡睡威@鳳凰"
+    ],
+    "fight_id": 13,
+    "duration_ms": 928944,
+    "clear_dt_ms": 1798360680267,
+    "jobs": {
+      "熬夜威@鳳凰": "Paladin",
+      "馥瑪@伊弗利特": "Samurai",
+      "冰天使@迦樓羅": "Warrior",
+      "假旗jp@迦樓羅": "BlackMage",
+      "煎餅@伊弗利特": "Sage",
+      "Kabibo@鳳凰": "Astrologian",
+      "十字薔薇@迦樓羅": "Dragoon",
+      "睡睡威@鳳凰": "Dancer"
+    }
+  },
+  {
+    "code": "HdbawFNQjY9X2ZkJ",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "熬夜威@鳳凰",
+      "馥瑪@伊弗利特",
+      "冰天使@迦樓羅",
+      "假旗jp@迦樓羅",
+      "煎餅@伊弗利特",
+      "Kabibo@鳳凰",
+      "十字薔薇@迦樓羅",
+      "睡睡威@鳳凰"
+    ],
+    "fight_id": 15,
+    "duration_ms": 944959,
+    "clear_dt_ms": 1798361862969,
+    "jobs": {
+      "熬夜威@鳳凰": "Paladin",
+      "馥瑪@伊弗利特": "Samurai",
+      "冰天使@迦樓羅": "Warrior",
+      "假旗jp@迦樓羅": "BlackMage",
+      "煎餅@伊弗利特": "Sage",
+      "Kabibo@鳳凰": "Astrologian",
+      "十字薔薇@迦樓羅": "Dragoon",
+      "睡睡威@鳳凰": "Dancer"
+    }
   }
 ]
