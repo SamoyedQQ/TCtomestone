@@ -156338,5 +156338,61 @@
       "Pocha@奧汀": "Paladin",
       "Edsel@伊弗利特": "Viper"
     }
+  },
+  {
+    "code": "Fhrjz2AtCwmfpn39",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "是又怎樣@奧汀",
+      "伊芙利特@奧汀",
+      "楓林爺爺@鳳凰",
+      "Nepnep@利維坦",
+      "Yee二點零@鳳凰",
+      "伊卡@伊弗利特",
+      "丶芊菓@伊弗利特",
+      "Kennyy@迦樓羅"
+    ],
+    "fight_id": 1,
+    "duration_ms": 1120739,
+    "clear_dt_ms": 1798348755589,
+    "jobs": {
+      "是又怎樣@奧汀": "Ninja",
+      "伊芙利特@奧汀": "DarkKnight",
+      "楓林爺爺@鳳凰": "Paladin",
+      "Nepnep@利維坦": "Pictomancer",
+      "Yee二點零@鳳凰": "Viper",
+      "伊卡@伊弗利特": "Bard",
+      "丶芊菓@伊弗利特": "Scholar",
+      "Kennyy@迦樓羅": "Astrologian"
+    }
+  },
+  {
+    "code": "ngGdW9qT6zyHQMVa",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "楓林爺爺@鳳凰",
+      "丶芊菓@伊弗利特",
+      "是又怎樣@奧汀",
+      "Yee二點零@鳳凰",
+      "伊卡@伊弗利特",
+      "Kennyy@迦樓羅",
+      "伊芙利特@奧汀",
+      "Nepnep@利維坦"
+    ],
+    "fight_id": 9,
+    "duration_ms": 1120741,
+    "clear_dt_ms": 1798348755591,
+    "jobs": {
+      "楓林爺爺@鳳凰": "Paladin",
+      "丶芊菓@伊弗利特": "Scholar",
+      "是又怎樣@奧汀": "Ninja",
+      "Yee二點零@鳳凰": "Viper",
+      "伊卡@伊弗利特": "Bard",
+      "Kennyy@迦樓羅": "Astrologian",
+      "伊芙利特@奧汀": "DarkKnight",
+      "Nepnep@利維坦": "Pictomancer"
+    }
   }
 ]
