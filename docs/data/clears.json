@@ -156394,5 +156394,61 @@
       "伊芙利特@奧汀": "DarkKnight",
       "Nepnep@利維坦": "Pictomancer"
     }
+  },
+  {
+    "code": "LXqgtNdvzTfkFHmp",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "夜笙散華@奧汀",
+      "Darren@利維坦",
+      "賴蟲蟲@泰坦",
+      "五月@巴哈姆特",
+      "安茲烏爾·恭@迦樓羅",
+      "Jerky@迦樓羅",
+      "亞特蘭提斯@利維坦",
+      "笭@迦樓羅"
+    ],
+    "fight_id": 3,
+    "duration_ms": 986335,
+    "clear_dt_ms": 1798356490472,
+    "jobs": {
+      "夜笙散華@奧汀": "Dancer",
+      "Darren@利維坦": "Samurai",
+      "賴蟲蟲@泰坦": "Sage",
+      "五月@巴哈姆特": "Paladin",
+      "安茲烏爾·恭@迦樓羅": "BlackMage",
+      "Jerky@迦樓羅": "Gunbreaker",
+      "亞特蘭提斯@利維坦": "WhiteMage",
+      "笭@迦樓羅": "Pictomancer"
+    }
+  },
+  {
+    "code": "CT9pArHj87qMbfBv",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "Sweet@奧汀",
+      "Acedia@泰坦",
+      "Sekiro@迦樓羅",
+      "Edsel@伊弗利特",
+      "風語yc@迦樓羅",
+      "二v@迦樓羅",
+      "李丁路哲@迦樓羅",
+      "熊貓@利維坦"
+    ],
+    "fight_id": 3,
+    "duration_ms": 1096800,
+    "clear_dt_ms": 1798347805743,
+    "jobs": {
+      "Sweet@奧汀": "BlackMage",
+      "Acedia@泰坦": "Paladin",
+      "Sekiro@迦樓羅": "Ninja",
+      "Edsel@伊弗利特": "Machinist",
+      "風語yc@迦樓羅": "Astrologian",
+      "二v@迦樓羅": "DarkKnight",
+      "李丁路哲@迦樓羅": "Samurai",
+      "熊貓@利維坦": "Scholar"
+    }
   }
 ]
