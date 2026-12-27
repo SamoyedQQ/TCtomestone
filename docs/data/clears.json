@@ -156254,5 +156254,89 @@
       "神宗@迦樓羅": "Sage",
       "西雅圖拉拉肥@利維坦": "Bard"
     }
+  },
+  {
+    "code": "xmCD2P8yhYRM3bf9",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "閻龍@利維坦",
+      "果醬@奧汀",
+      "安迪歐@鳳凰",
+      "積美希@利維坦",
+      "拉肥叉燒@巴哈姆特",
+      "零殤@巴哈姆特",
+      "玥夏@利維坦",
+      "諾伊庫洛姆@迦樓羅"
+    ],
+    "fight_id": 1,
+    "duration_ms": 1121680,
+    "clear_dt_ms": 1798339160716,
+    "jobs": {
+      "閻龍@利維坦": "Bard",
+      "果醬@奧汀": "Pictomancer",
+      "安迪歐@鳳凰": "DarkKnight",
+      "積美希@利維坦": "Paladin",
+      "拉肥叉燒@巴哈姆特": "Reaper",
+      "零殤@巴哈姆特": "Scholar",
+      "玥夏@利維坦": "Viper",
+      "諾伊庫洛姆@迦樓羅": "Astrologian"
+    }
+  },
+  {
+    "code": "GHjz4vw3xgbtrA9R",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "一龍@迦樓羅",
+      "弦凱@巴哈姆特",
+      "柳如烟@伊弗利特",
+      "Racqn@伊弗利特",
+      "羽丘的怪女生@迦樓羅",
+      "風語yc@迦樓羅",
+      "Jack傑哥@奧汀",
+      "Ecnal@鳳凰"
+    ],
+    "fight_id": 2,
+    "duration_ms": 1119675,
+    "clear_dt_ms": 1798340606569,
+    "jobs": {
+      "一龍@迦樓羅": "Reaper",
+      "弦凱@巴哈姆特": "Samurai",
+      "柳如烟@伊弗利特": "Astrologian",
+      "Racqn@伊弗利特": "Bard",
+      "羽丘的怪女生@迦樓羅": "Paladin",
+      "風語yc@迦樓羅": "BlackMage",
+      "Jack傑哥@奧汀": "Scholar",
+      "Ecnal@鳳凰": "DarkKnight"
+    }
+  },
+  {
+    "code": "ygFRZr9jA3GHM1xw",
+    "title": "Futures Rewritten",
+    "encounter": "Futures Rewritten",
+    "players": [
+      "Maxmmm@巴哈姆特",
+      "尤吉歐@伊弗利特",
+      "弍玝@伊弗利特",
+      "可樂加牛奶@伊弗利特",
+      "黃色小惡魔@利維坦",
+      "夏夕夏景@伊弗利特",
+      "Pocha@奧汀",
+      "Edsel@伊弗利特"
+    ],
+    "fight_id": 15,
+    "duration_ms": 1121553,
+    "clear_dt_ms": 1798200520478,
+    "jobs": {
+      "Maxmmm@巴哈姆特": "DarkKnight",
+      "尤吉歐@伊弗利特": "WhiteMage",
+      "弍玝@伊弗利特": "Dancer",
+      "可樂加牛奶@伊弗利特": "Reaper",
+      "黃色小惡魔@利維坦": "Pictomancer",
+      "夏夕夏景@伊弗利特": "Scholar",
+      "Pocha@奧汀": "Paladin",
+      "Edsel@伊弗利特": "Viper"
+    }
   }
 ]
