@@ -157990,5 +157990,61 @@
       "阿城城@迦樓羅": "Monk",
       "歪尤尤@巴哈姆特": "BlackMage"
     }
+  },
+  {
+    "code": "c7brZmj6a9LqFB1g",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "逢魔時王@迦樓羅",
+      "莫塔里小土豆@奧汀",
+      "麥克雞快@巴哈姆特",
+      "黑貴賓@鳳凰",
+      "Jin@迦樓羅",
+      "Kiwii@鳳凰",
+      "Cryus@鳳凰",
+      "捷子哥八@伊弗利特"
+    ],
+    "fight_id": 2,
+    "duration_ms": 1121578,
+    "clear_dt_ms": 1798483611158,
+    "jobs": {
+      "逢魔時王@迦樓羅": "Pictomancer",
+      "莫塔里小土豆@奧汀": "Gunbreaker",
+      "麥克雞快@巴哈姆特": "Dragoon",
+      "黑貴賓@鳳凰": "Samurai",
+      "Jin@迦樓羅": "Sage",
+      "Kiwii@鳳凰": "DarkKnight",
+      "Cryus@鳳凰": "Astrologian",
+      "捷子哥八@伊弗利特": "Dancer"
+    }
+  },
+  {
+    "code": "4FHcGpDmYNnj2t1X",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "虹怨@泰坦",
+      "冴汰@鳳凰",
+      "緋櫻@伊弗利特",
+      "巴巴魯ㄋ一ㄝ@迦樓羅",
+      "花無十一日紅@迦樓羅",
+      "Niness@迦樓羅",
+      "Abao@迦樓羅",
+      "吾視聽兩不聞@鳳凰"
+    ],
+    "fight_id": 16,
+    "duration_ms": 960859,
+    "clear_dt_ms": 1798480882955,
+    "jobs": {
+      "虹怨@泰坦": "Sage",
+      "冴汰@鳳凰": "WhiteMage",
+      "緋櫻@伊弗利特": "Paladin",
+      "巴巴魯ㄋ一ㄝ@迦樓羅": "Dancer",
+      "花無十一日紅@迦樓羅": "Monk",
+      "Niness@迦樓羅": "DarkKnight",
+      "Abao@迦樓羅": "Ninja",
+      "吾視聽兩不聞@鳳凰": "Summoner"
+    }
   }
 ]
