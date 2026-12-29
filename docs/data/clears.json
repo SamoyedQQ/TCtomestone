@@ -158382,5 +158382,201 @@
       "松鼠不會飛@鳳凰": "Paladin",
       "班點@鳳凰": "Machinist"
     }
+  },
+  {
+    "code": "4fmp8BQTNPadwy1M",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "直升機@鳳凰",
+      "Desinc@奧汀",
+      "Zven@鳳凰",
+      "丹尼獅@奧汀",
+      "Linsh@泰坦",
+      "閻龍@利維坦",
+      "逢魔時王@迦樓羅",
+      "羽丘的怪女生@迦樓羅"
+    ],
+    "fight_id": 6,
+    "duration_ms": 1120721,
+    "clear_dt_ms": 1798564850276,
+    "jobs": {
+      "直升機@鳳凰": "Astrologian",
+      "Desinc@奧汀": "Samurai",
+      "Zven@鳳凰": "Gunbreaker",
+      "丹尼獅@奧汀": "Sage",
+      "Linsh@泰坦": "Viper",
+      "閻龍@利維坦": "Bard",
+      "逢魔時王@迦樓羅": "Pictomancer",
+      "羽丘的怪女生@迦樓羅": "DarkKnight"
+    }
+  },
+  {
+    "code": "vt7cTfg1CRMYr9XK",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "路邊一條浪浪@利維坦",
+      "佩羅羅奇諾@奧汀",
+      "Sere雪莎@伊弗利特",
+      "方糖拉@利維坦",
+      "我是一支小草@迦樓羅",
+      "我姓斗名叫m@鳳凰",
+      "Souru@利維坦",
+      "米利斯@巴哈姆特"
+    ],
+    "fight_id": 2,
+    "duration_ms": 1120060,
+    "clear_dt_ms": 1798562834256,
+    "jobs": {
+      "路邊一條浪浪@利維坦": "Scholar",
+      "佩羅羅奇諾@奧汀": "Monk",
+      "Sere雪莎@伊弗利特": "Pictomancer",
+      "方糖拉@利維坦": "Astrologian",
+      "我是一支小草@迦樓羅": "Paladin",
+      "我姓斗名叫m@鳳凰": "DarkKnight",
+      "Souru@利維坦": "Reaper",
+      "米利斯@巴哈姆特": "Machinist"
+    }
+  },
+  {
+    "code": "Y7bKF8RBm3M2wazd",
+    "title": "Ultimates (Legacy)",
+    "encounter": "The Ultima Weapon",
+    "players": [
+      "露露艾特@巴哈姆特",
+      "凱薩@迦樓羅",
+      "不想上班@伊弗利特",
+      "軟萌凱凱醬@奧汀",
+      "Yongno@伊弗利特",
+      "雷火劍@伊弗利特",
+      "黑乃貓@利維坦",
+      "繳械魔咒@利維坦"
+    ],
+    "fight_id": 4,
+    "duration_ms": 852592,
+    "clear_dt_ms": 1798565899610,
+    "jobs": {
+      "露露艾特@巴哈姆特": "DarkKnight",
+      "凱薩@迦樓羅": "Summoner",
+      "不想上班@伊弗利特": "Dancer",
+      "軟萌凱凱醬@奧汀": "Sage",
+      "Yongno@伊弗利特": "Samurai",
+      "雷火劍@伊弗利特": "Gunbreaker",
+      "黑乃貓@利維坦": "Astrologian",
+      "繳械魔咒@利維坦": "Monk"
+    }
+  },
+  {
+    "code": "LNj18DhX7g39tTP2",
+    "title": "Ultimates (Legacy)",
+    "encounter": "The Ultima Weapon",
+    "players": [
+      "緋櫻月璃@迦樓羅",
+      "風橙煙沐@鳳凰",
+      "Meshi@鳳凰",
+      "深雪烏冬@鳳凰",
+      "冰雪萌萌@鳳凰",
+      "Koyaki@鳳凰",
+      "夜雨澪音@鳳凰",
+      "花凝凋落@巴哈姆特"
+    ],
+    "fight_id": 27,
+    "duration_ms": 845259,
+    "clear_dt_ms": 1798566097079,
+    "jobs": {
+      "緋櫻月璃@迦樓羅": "Dancer",
+      "風橙煙沐@鳳凰": "Summoner",
+      "Meshi@鳳凰": "Warrior",
+      "深雪烏冬@鳳凰": "Paladin",
+      "冰雪萌萌@鳳凰": "Scholar",
+      "Koyaki@鳳凰": "Astrologian",
+      "夜雨澪音@鳳凰": "RedMage",
+      "花凝凋落@巴哈姆特": "Ninja"
+    }
+  },
+  {
+    "code": "WxJYHt63VAr8ZpjM",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Omega / Omega-M / Alpha Omega",
+    "players": [
+      "穗曦@伊弗利特",
+      "Rboaaa@利維坦",
+      "夜神天祈@伊弗利特",
+      "半月糖@伊弗利特",
+      "黑羽喵@鳳凰",
+      "魔法黑森林@鳳凰",
+      "雄雄@利維坦",
+      "薩堤洛斯@伊弗利特"
+    ],
+    "fight_id": 23,
+    "duration_ms": 1137385,
+    "clear_dt_ms": 1798565026638,
+    "jobs": {
+      "穗曦@伊弗利特": "Scholar",
+      "Rboaaa@利維坦": "BlackMage",
+      "夜神天祈@伊弗利特": "Reaper",
+      "半月糖@伊弗利特": "Paladin",
+      "黑羽喵@鳳凰": "Bard",
+      "魔法黑森林@鳳凰": "Viper",
+      "雄雄@利維坦": "Astrologian",
+      "薩堤洛斯@伊弗利特": "DarkKnight"
+    }
+  },
+  {
+    "code": "dAzfw2JXj7bt8YPm",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Omega / Omega-M / Alpha Omega",
+    "players": [
+      "Acedia@泰坦",
+      "Krista@奧汀",
+      "Sweet@奧汀",
+      "Mokame@奧汀",
+      "波蝶琉璃@奧汀",
+      "璐咘@奧汀",
+      "Wegone@奧汀",
+      "Grove@奧汀"
+    ],
+    "fight_id": 6,
+    "duration_ms": 1128330,
+    "clear_dt_ms": 1798555978377,
+    "jobs": {
+      "Acedia@泰坦": "Paladin",
+      "Krista@奧汀": "Sage",
+      "Sweet@奧汀": "Bard",
+      "Mokame@奧汀": "BlackMage",
+      "波蝶琉璃@奧汀": "Scholar",
+      "璐咘@奧汀": "DarkKnight",
+      "Wegone@奧汀": "Reaper",
+      "Grove@奧汀": "Monk"
+    }
+  },
+  {
+    "code": "dAzfw2JXj7bt8YPm",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Omega / Omega-M / Alpha Omega",
+    "players": [
+      "Krista@奧汀",
+      "Sweet@奧汀",
+      "Mokame@奧汀",
+      "波蝶琉璃@奧汀",
+      "璐咘@奧汀",
+      "Wegone@奧汀",
+      "Grove@奧汀",
+      "Acedia@泰坦"
+    ],
+    "fight_id": 17,
+    "duration_ms": 1135840,
+    "clear_dt_ms": 1798560433232,
+    "jobs": {
+      "Krista@奧汀": "Sage",
+      "Sweet@奧汀": "Bard",
+      "Mokame@奧汀": "BlackMage",
+      "波蝶琉璃@奧汀": "Scholar",
+      "璐咘@奧汀": "DarkKnight",
+      "Wegone@奧汀": "Reaper",
+      "Grove@奧汀": "Monk",
+      "Acedia@泰坦": "Gunbreaker"
+    }
   }
 ]
