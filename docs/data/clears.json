@@ -158186,5 +158186,89 @@
       "賴蟲蟲@泰坦": "Sage",
       "Verniy@迦樓羅": "Dancer"
     }
+  },
+  {
+    "code": "cYBT6ZgbFNp41fjm",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "香蕉大濕@伊弗利特",
+      "空澄雪奈o@伊弗利特",
+      "Seira@利維坦",
+      "陰暗爬行初華@利維坦",
+      "黑乃貓@利維坦",
+      "夜笙散華@奧汀",
+      "阿萬音鈴羽@利維坦",
+      "薩菈莎莎@迦樓羅"
+    ],
+    "fight_id": 8,
+    "duration_ms": 819374,
+    "clear_dt_ms": 1798551478188,
+    "jobs": {
+      "香蕉大濕@伊弗利特": "Dancer",
+      "空澄雪奈o@伊弗利特": "Sage",
+      "Seira@利維坦": "RedMage",
+      "陰暗爬行初華@利維坦": "Summoner",
+      "黑乃貓@利維坦": "Astrologian",
+      "夜笙散華@奧汀": "Monk",
+      "阿萬音鈴羽@利維坦": "Gunbreaker",
+      "薩菈莎莎@迦樓羅": "Paladin"
+    }
+  },
+  {
+    "code": "L2tHThaRGVwypdP9",
+    "title": "11",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "Ao@迦樓羅",
+      "紅燒竹鼠@迦樓羅",
+      "八奈見杏菜@迦樓羅",
+      "葉子是也@迦樓羅",
+      "茶水@迦樓羅",
+      "小瓦@迦樓羅",
+      "樹林游盛閔@迦樓羅",
+      "Poma@泰坦"
+    ],
+    "fight_id": 9,
+    "duration_ms": 1055259,
+    "clear_dt_ms": 1798550681043,
+    "jobs": {
+      "Ao@迦樓羅": "Dancer",
+      "紅燒竹鼠@迦樓羅": "DarkKnight",
+      "八奈見杏菜@迦樓羅": "BlackMage",
+      "葉子是也@迦樓羅": "Gunbreaker",
+      "茶水@迦樓羅": "Astrologian",
+      "小瓦@迦樓羅": "Samurai",
+      "樹林游盛閔@迦樓羅": "Monk",
+      "Poma@泰坦": "Scholar"
+    }
+  },
+  {
+    "code": "81ZHa2rjtTDpdmWx",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "亞特蘭提斯@利維坦",
+      "天倉澪@巴哈姆特",
+      "Aimbao@奧汀",
+      "阿格尼絲@奧汀",
+      "Isla@伊弗利特",
+      "冬馬和紗@鳳凰",
+      "飛天瓠瓜@鳳凰",
+      "Bdo水余月@鳳凰"
+    ],
+    "fight_id": 8,
+    "duration_ms": 957302,
+    "clear_dt_ms": 1798548060332,
+    "jobs": {
+      "亞特蘭提斯@利維坦": "WhiteMage",
+      "天倉澪@巴哈姆特": "DarkKnight",
+      "Aimbao@奧汀": "Ninja",
+      "阿格尼絲@奧汀": "BlackMage",
+      "Isla@伊弗利特": "Scholar",
+      "冬馬和紗@鳳凰": "Viper",
+      "飛天瓠瓜@鳳凰": "Dancer",
+      "Bdo水余月@鳳凰": "Paladin"
+    }
   }
 ]
