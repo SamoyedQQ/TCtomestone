@@ -158578,5 +158578,33 @@
       "Grove@奧汀": "Monk",
       "Acedia@泰坦": "Gunbreaker"
     }
+  },
+  {
+    "code": "fgpWBPjLNJ72avhF",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "雪梨歌劇院@巴哈姆特",
+      "狐翼@利維坦",
+      "Mosir@迦樓羅",
+      "Soyo@鳳凰",
+      "小龍@鳳凰",
+      "炎@鳳凰",
+      "Isla@伊弗利特",
+      "社會底層@鳳凰"
+    ],
+    "fight_id": 4,
+    "duration_ms": 961753,
+    "clear_dt_ms": 1798556987767,
+    "jobs": {
+      "雪梨歌劇院@巴哈姆特": "Machinist",
+      "狐翼@利維坦": "Dragoon",
+      "Mosir@迦樓羅": "Monk",
+      "Soyo@鳳凰": "BlackMage",
+      "小龍@鳳凰": "DarkKnight",
+      "炎@鳳凰": "Gunbreaker",
+      "Isla@伊弗利特": "Scholar",
+      "社會底層@鳳凰": "WhiteMage"
+    }
   }
 ]
