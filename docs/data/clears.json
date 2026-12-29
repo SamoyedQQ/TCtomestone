@@ -158606,5 +158606,33 @@
       "Isla@伊弗利特": "Scholar",
       "社會底層@鳳凰": "WhiteMage"
     }
+  },
+  {
+    "code": "RpfJB8H23Ty6a4MP",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "軟萌凱凱醬@奧汀",
+      "夸@迦樓羅",
+      "Abao@迦樓羅",
+      "明鏡止水@鳳凰",
+      "吾視聽兩不聞@鳳凰",
+      "Diaulo@迦樓羅",
+      "煎餅@伊弗利特",
+      "花無十一日紅@迦樓羅"
+    ],
+    "fight_id": 9,
+    "duration_ms": 951945,
+    "clear_dt_ms": 1798579238470,
+    "jobs": {
+      "軟萌凱凱醬@奧汀": "Sage",
+      "夸@迦樓羅": "Astrologian",
+      "Abao@迦樓羅": "Ninja",
+      "明鏡止水@鳳凰": "Paladin",
+      "吾視聽兩不聞@鳳凰": "Summoner",
+      "Diaulo@迦樓羅": "DarkKnight",
+      "煎餅@伊弗利特": "Machinist",
+      "花無十一日紅@迦樓羅": "Monk"
+    }
   }
 ]
