@@ -158270,5 +158270,117 @@
       "飛天瓠瓜@鳳凰": "Dancer",
       "Bdo水余月@鳳凰": "Paladin"
     }
+  },
+  {
+    "code": "7fZjrALnK1TH8haN",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "露米婭絲@鳳凰",
+      "伊芙利特@奧汀",
+      "Brutal@利維坦",
+      "Nepnep@利維坦",
+      "雷夢雷夢@巴哈姆特",
+      "企鵝的白白@巴哈姆特",
+      "禰@巴哈姆特",
+      "佩羅羅奇諾@奧汀"
+    ],
+    "fight_id": 9,
+    "duration_ms": 1123017,
+    "clear_dt_ms": 1798542297094,
+    "jobs": {
+      "露米婭絲@鳳凰": "Dancer",
+      "伊芙利特@奧汀": "DarkKnight",
+      "Brutal@利維坦": "Dragoon",
+      "Nepnep@利維坦": "BlackMage",
+      "雷夢雷夢@巴哈姆特": "Sage",
+      "企鵝的白白@巴哈姆特": "Paladin",
+      "禰@巴哈姆特": "WhiteMage",
+      "佩羅羅奇諾@奧汀": "Monk"
+    }
+  },
+  {
+    "code": "aYDdRGyVt1ZW6k3b",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Omega / Omega-M / Alpha Omega",
+    "players": [
+      "半月糖@伊弗利特",
+      "黑羽喵@鳳凰",
+      "Nemo捏摸@利維坦",
+      "夜神天祈@伊弗利特",
+      "Soyo虧虧@利維坦",
+      "魔法黑森林@鳳凰",
+      "雄雄@利維坦",
+      "薩堤洛斯@伊弗利特"
+    ],
+    "fight_id": 8,
+    "duration_ms": 1135435,
+    "clear_dt_ms": 1798559104680,
+    "jobs": {
+      "半月糖@伊弗利特": "Paladin",
+      "黑羽喵@鳳凰": "Bard",
+      "Nemo捏摸@利維坦": "Sage",
+      "夜神天祈@伊弗利特": "BlackMage",
+      "Soyo虧虧@利維坦": "Ninja",
+      "魔法黑森林@鳳凰": "Viper",
+      "雄雄@利維坦": "Astrologian",
+      "薩堤洛斯@伊弗利特": "DarkKnight"
+    }
+  },
+  {
+    "code": "Z8nPJBfYydrC3wjv",
+    "title": "Ultimates (Legacy) - 12-29 -",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "島田@鳳凰",
+      "地精@鳳凰",
+      "莎糖邦餅@鳳凰",
+      "洛雲@鳳凰",
+      "十趴@鳳凰",
+      "夏夜喵月@鳳凰",
+      "松鼠不會飛@鳳凰",
+      "班點@鳳凰"
+    ],
+    "fight_id": 3,
+    "duration_ms": 988172,
+    "clear_dt_ms": 1798555053521,
+    "jobs": {
+      "島田@鳳凰": "Ninja",
+      "地精@鳳凰": "Pictomancer",
+      "莎糖邦餅@鳳凰": "WhiteMage",
+      "洛雲@鳳凰": "Samurai",
+      "十趴@鳳凰": "DarkKnight",
+      "夏夜喵月@鳳凰": "Sage",
+      "松鼠不會飛@鳳凰": "Paladin",
+      "班點@鳳凰": "Machinist"
+    }
+  },
+  {
+    "code": "Z8nPJBfYydrC3wjv",
+    "title": "Ultimates (Legacy) - 12-29 -",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "島田@鳳凰",
+      "地精@鳳凰",
+      "莎糖邦餅@鳳凰",
+      "洛雲@鳳凰",
+      "十趴@鳳凰",
+      "夏夜喵月@鳳凰",
+      "松鼠不會飛@鳳凰",
+      "班點@鳳凰"
+    ],
+    "fight_id": 5,
+    "duration_ms": 988950,
+    "clear_dt_ms": 1798557098872,
+    "jobs": {
+      "島田@鳳凰": "Ninja",
+      "地精@鳳凰": "Pictomancer",
+      "莎糖邦餅@鳳凰": "WhiteMage",
+      "洛雲@鳳凰": "Samurai",
+      "十趴@鳳凰": "DarkKnight",
+      "夏夜喵月@鳳凰": "Sage",
+      "松鼠不會飛@鳳凰": "Paladin",
+      "班點@鳳凰": "Machinist"
+    }
   }
 ]
