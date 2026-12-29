@@ -158102,5 +158102,33 @@
       "阿多尼斯@鳳凰": "Dragoon",
       "新手一名@伊弗利特": "Paladin"
     }
+  },
+  {
+    "code": "ZHmTFNv8ahJXxkr9",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "伊芙利特@奧汀",
+      "月亮阿緹密絲@迦樓羅",
+      "可樂加牛奶@伊弗利特",
+      "Mr牛奶糖@巴哈姆特",
+      "安全上壘@巴哈姆特",
+      "黑魔@奧汀",
+      "Lavid@鳳凰",
+      "弍玝@伊弗利特"
+    ],
+    "fight_id": 6,
+    "duration_ms": 1122148,
+    "clear_dt_ms": 1798529565597,
+    "jobs": {
+      "伊芙利特@奧汀": "DarkKnight",
+      "月亮阿緹密絲@迦樓羅": "WhiteMage",
+      "可樂加牛奶@伊弗利特": "Reaper",
+      "Mr牛奶糖@巴哈姆特": "Sage",
+      "安全上壘@巴哈姆特": "Monk",
+      "黑魔@奧汀": "BlackMage",
+      "Lavid@鳳凰": "Paladin",
+      "弍玝@伊弗利特": "Dancer"
+    }
   }
 ]
