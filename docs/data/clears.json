@@ -159250,5 +159250,33 @@
       "農夫三拳@迦樓羅": "Monk",
       "Gguy居蓋@奧汀": "Dragoon"
     }
+  },
+  {
+    "code": "H9CcpK8BYwgd14GT",
+    "title": "eyJkIjp7InN0eWxlIjp7ImNvbnRlbnQtYmctb3BhY2l0eSI6IjAifSwiY29sd2lkdGgiOnsiX2ktY2xhc3MiOiI5IiwiX2ktcmFu",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "伊里絲@迦樓羅",
+      "Fluxy@巴哈姆特",
+      "璃羽玥@鳳凰",
+      "千反田@鳳凰",
+      "薇妮寫詩@伊弗利特",
+      "喵小柒@鳳凰",
+      "Pocha@奧汀",
+      "米利斯@巴哈姆特"
+    ],
+    "fight_id": 23,
+    "duration_ms": 1122537,
+    "clear_dt_ms": 1798654781836,
+    "jobs": {
+      "伊里絲@迦樓羅": "Gunbreaker",
+      "Fluxy@巴哈姆特": "Ninja",
+      "璃羽玥@鳳凰": "Astrologian",
+      "千反田@鳳凰": "Samurai",
+      "薇妮寫詩@伊弗利特": "BlackMage",
+      "喵小柒@鳳凰": "Sage",
+      "Pocha@奧汀": "Paladin",
+      "米利斯@巴哈姆特": "Machinist"
+    }
   }
 ]
