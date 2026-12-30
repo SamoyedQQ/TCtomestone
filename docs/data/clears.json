@@ -158802,5 +158802,33 @@
       "跟隨黨和人民@奧汀": "Summoner",
       "豆豆@迦樓羅": "Samurai"
     }
+  },
+  {
+    "code": "Nc9RPzKgWw3YjZnV",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "毛毛雨@泰坦",
+      "藍方@巴哈姆特",
+      "葉月小雪@奧汀",
+      "Yorianasa@迦樓羅",
+      "冬天@泰坦",
+      "Nicak@巴哈姆特",
+      "快一米@巴哈姆特",
+      "茶蛋@奧汀"
+    ],
+    "fight_id": 3,
+    "duration_ms": 790750,
+    "clear_dt_ms": 1798614680829,
+    "jobs": {
+      "毛毛雨@泰坦": "Scholar",
+      "藍方@巴哈姆特": "Paladin",
+      "葉月小雪@奧汀": "Bard",
+      "Yorianasa@迦樓羅": "Warrior",
+      "冬天@泰坦": "Viper",
+      "Nicak@巴哈姆特": "Reaper",
+      "快一米@巴哈姆特": "Summoner",
+      "茶蛋@奧汀": "Astrologian"
+    }
   }
 ]
