@@ -158634,5 +158634,33 @@
       "煎餅@伊弗利特": "Machinist",
       "花無十一日紅@迦樓羅": "Monk"
     }
+  },
+  {
+    "code": "2XT13QaL4dJxKhpr",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "空澄雪奈o@伊弗利特",
+      "希克列斯@鳳凰",
+      "Umisa@迦樓羅",
+      "彌米@鳳凰",
+      "柯基犬@奧汀",
+      "肥美浣熊@鳳凰",
+      "冠老闆@利維坦",
+      "軟萌凱凱醬@奧汀"
+    ],
+    "fight_id": 18,
+    "duration_ms": 856849,
+    "clear_dt_ms": 1798585532825,
+    "jobs": {
+      "空澄雪奈o@伊弗利特": "Paladin",
+      "希克列斯@鳳凰": "Samurai",
+      "Umisa@迦樓羅": "Warrior",
+      "彌米@鳳凰": "Summoner",
+      "柯基犬@奧汀": "Astrologian",
+      "肥美浣熊@鳳凰": "Monk",
+      "冠老闆@利維坦": "Dancer",
+      "軟萌凱凱醬@奧汀": "Sage"
+    }
   }
 ]
