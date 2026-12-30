@@ -158662,5 +158662,145 @@
       "冠老闆@利維坦": "Dancer",
       "軟萌凱凱醬@奧汀": "Sage"
     }
+  },
+  {
+    "code": "f93TJbxKFANhMwDR",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "Kaka@奧汀",
+      "艾斯帝尼安@巴哈姆特",
+      "狗兵@奧汀",
+      "Liange@利維坦",
+      "Jack傑哥@奧汀",
+      "Kennyt@巴哈姆特",
+      "Levia炭@利維坦",
+      "新約能天使@奧汀"
+    ],
+    "fight_id": 8,
+    "duration_ms": 1121104,
+    "clear_dt_ms": 1798611040686,
+    "jobs": {
+      "Kaka@奧汀": "Astrologian",
+      "艾斯帝尼安@巴哈姆特": "Dragoon",
+      "狗兵@奧汀": "Paladin",
+      "Liange@利維坦": "Dancer",
+      "Jack傑哥@奧汀": "Scholar",
+      "Kennyt@巴哈姆特": "Monk",
+      "Levia炭@利維坦": "Warrior",
+      "新約能天使@奧汀": "Pictomancer"
+    }
+  },
+  {
+    "code": "dLXwzFRc47aKmVgr",
+    "title": "Ultimates (Legacy)",
+    "encounter": "The Epic of Alexander",
+    "players": [
+      "璐琋@泰坦",
+      "Morii@利維坦",
+      "Yongno@伊弗利特",
+      "Yu丷咩@奧汀",
+      "基廉列克@鳳凰",
+      "企鵝布丁@鳳凰",
+      "夏洛特鈴萌@鳳凰",
+      "風語yc@迦樓羅"
+    ],
+    "fight_id": 23,
+    "duration_ms": 988114,
+    "clear_dt_ms": 1798612441108,
+    "jobs": {
+      "璐琋@泰坦": "Dancer",
+      "Morii@利維坦": "Sage",
+      "Yongno@伊弗利特": "Summoner",
+      "Yu丷咩@奧汀": "Machinist",
+      "基廉列克@鳳凰": "Paladin",
+      "企鵝布丁@鳳凰": "WhiteMage",
+      "夏洛特鈴萌@鳳凰": "Warrior",
+      "風語yc@迦樓羅": "Monk"
+    }
+  },
+  {
+    "code": "tv4a3fznZLY9hFC1",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Nael Deus Darnus / Bahamut Prime / Twintania",
+    "players": [
+      "Kanna@泰坦",
+      "村長阿法@鳳凰",
+      "歐嚕嚕@迦樓羅",
+      "嵐心@巴哈姆特",
+      "望舒@巴哈姆特",
+      "蘇蘇兒@巴哈姆特",
+      "跟隨黨和人民@奧汀",
+      "豆豆@迦樓羅"
+    ],
+    "fight_id": 12,
+    "duration_ms": 1061974,
+    "clear_dt_ms": 1798602058618,
+    "jobs": {
+      "Kanna@泰坦": "Sage",
+      "村長阿法@鳳凰": "Viper",
+      "歐嚕嚕@迦樓羅": "Paladin",
+      "嵐心@巴哈姆特": "Warrior",
+      "望舒@巴哈姆特": "Dancer",
+      "蘇蘇兒@巴哈姆特": "Astrologian",
+      "跟隨黨和人民@奧汀": "Summoner",
+      "豆豆@迦樓羅": "Samurai"
+    }
+  },
+  {
+    "code": "tv4a3fznZLY9hFC1",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Nael Deus Darnus / Bahamut Prime / Twintania",
+    "players": [
+      "Kanna@泰坦",
+      "村長阿法@鳳凰",
+      "歐嚕嚕@迦樓羅",
+      "嵐心@巴哈姆特",
+      "望舒@巴哈姆特",
+      "蘇蘇兒@巴哈姆特",
+      "跟隨黨和人民@奧汀",
+      "豆豆@迦樓羅"
+    ],
+    "fight_id": 13,
+    "duration_ms": 1042228,
+    "clear_dt_ms": 1798603431457,
+    "jobs": {
+      "Kanna@泰坦": "Sage",
+      "村長阿法@鳳凰": "Viper",
+      "歐嚕嚕@迦樓羅": "Paladin",
+      "嵐心@巴哈姆特": "Warrior",
+      "望舒@巴哈姆特": "Dancer",
+      "蘇蘇兒@巴哈姆特": "Astrologian",
+      "跟隨黨和人民@奧汀": "Summoner",
+      "豆豆@迦樓羅": "Samurai"
+    }
+  },
+  {
+    "code": "tv4a3fznZLY9hFC1",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Nael Deus Darnus / Bahamut Prime / Twintania",
+    "players": [
+      "Kanna@泰坦",
+      "村長阿法@鳳凰",
+      "歐嚕嚕@迦樓羅",
+      "嵐心@巴哈姆特",
+      "望舒@巴哈姆特",
+      "蘇蘇兒@巴哈姆特",
+      "跟隨黨和人民@奧汀",
+      "豆豆@迦樓羅"
+    ],
+    "fight_id": 14,
+    "duration_ms": 1018890,
+    "clear_dt_ms": 1798604567869,
+    "jobs": {
+      "Kanna@泰坦": "Sage",
+      "村長阿法@鳳凰": "Viper",
+      "歐嚕嚕@迦樓羅": "Paladin",
+      "嵐心@巴哈姆特": "Warrior",
+      "望舒@巴哈姆特": "Dancer",
+      "蘇蘇兒@巴哈姆特": "Astrologian",
+      "跟隨黨和人民@奧汀": "Summoner",
+      "豆豆@迦樓羅": "Samurai"
+    }
   }
 ]
