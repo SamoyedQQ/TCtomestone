@@ -159334,5 +159334,33 @@
       "蒙娜麗插微翹@鳳凰": "Dancer",
       "楓雪@利維坦": "Samurai"
     }
+  },
+  {
+    "code": "N3MmCqL1g7bYwHDG",
+    "title": "eyJkIjp7InN0eWxlIjp7ImNvbnRlbnQtYmctb3BhY2l0eSI6IjAifSwiY29sd2lkdGgiOnsiX2ktY2xhc3MiOiI5IiwiX2ktcmFu",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "柳如烟@伊弗利特",
+      "Yee二點零@鳳凰",
+      "Domirn@巴哈姆特",
+      "企鵝的白白@巴哈姆特",
+      "水無月空@伊弗利特",
+      "艾斯帝尼安@巴哈姆特",
+      "Equno@迦樓羅",
+      "薇妮寫詩@伊弗利特"
+    ],
+    "fight_id": 45,
+    "duration_ms": 1119177,
+    "clear_dt_ms": 1798665433845,
+    "jobs": {
+      "柳如烟@伊弗利特": "DarkKnight",
+      "Yee二點零@鳳凰": "Viper",
+      "Domirn@巴哈姆特": "Bard",
+      "企鵝的白白@巴哈姆特": "Paladin",
+      "水無月空@伊弗利特": "Scholar",
+      "艾斯帝尼安@巴哈姆特": "Dragoon",
+      "Equno@迦樓羅": "WhiteMage",
+      "薇妮寫詩@伊弗利特": "BlackMage"
+    }
   }
 ]
