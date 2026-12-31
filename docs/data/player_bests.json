@@ -496834,5 +496834,41 @@
     "timestamp_ms": 1798635536019,
     "duration_ms": 0,
     "phase_reached": 3
+  },
+  "柳如烟@伊弗利特:1079:DarkKnight": {
+    "name": "柳如烟",
+    "server": "伊弗利特",
+    "encounter_id": 1079,
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "is_clear": true,
+    "boss_hp_pct": 0.0,
+    "rdps": 18665.36088585711,
+    "adps": 20243.440620704023,
+    "parse_pct": 0.0,
+    "job": "DarkKnight",
+    "char_id": 1000958,
+    "report_code": "H9CcpK8BYwgd14GT",
+    "fight_id": 45,
+    "timestamp_ms": 1798665433845,
+    "duration_ms": 1119177,
+    "phase_reached": 0
+  },
+  "水無月空@伊弗利特:1079:Scholar": {
+    "name": "水無月空",
+    "server": "伊弗利特",
+    "encounter_id": 1079,
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "is_clear": true,
+    "boss_hp_pct": 0.0,
+    "rdps": 12538.370616243588,
+    "adps": 11000.851531614318,
+    "parse_pct": 0.0,
+    "job": "Scholar",
+    "char_id": 1000778,
+    "report_code": "H9CcpK8BYwgd14GT",
+    "fight_id": 45,
+    "timestamp_ms": 1798665433845,
+    "duration_ms": 1119177,
+    "phase_reached": 0
   }
 }
