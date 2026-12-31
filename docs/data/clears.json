@@ -159418,5 +159418,33 @@
       "Kanna@泰坦": "Sage",
       "豆豆@迦樓羅": "Samurai"
     }
+  },
+  {
+    "code": "mfXx2nGpyzLatwJq",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "直升機@鳳凰",
+      "浮米@泰坦",
+      "燉牛肉超好吃@奧汀",
+      "羽丘的怪女生@迦樓羅",
+      "艾斯帝尼安@巴哈姆特",
+      "安全上壘@巴哈姆特",
+      "白上喵雪@奧汀",
+      "阿冠@迦樓羅"
+    ],
+    "fight_id": 6,
+    "duration_ms": 1121413,
+    "clear_dt_ms": 1798708412808,
+    "jobs": {
+      "直升機@鳳凰": "Astrologian",
+      "浮米@泰坦": "Scholar",
+      "燉牛肉超好吃@奧汀": "Gunbreaker",
+      "羽丘的怪女生@迦樓羅": "DarkKnight",
+      "艾斯帝尼安@巴哈姆特": "Dragoon",
+      "安全上壘@巴哈姆特": "Monk",
+      "白上喵雪@奧汀": "BlackMage",
+      "阿冠@迦樓羅": "Dancer"
+    }
   }
 ]
