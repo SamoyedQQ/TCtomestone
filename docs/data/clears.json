@@ -159978,5 +159978,33 @@
       "晨sama@迦樓羅": "Pictomancer",
       "咆會長@奧汀": "Paladin"
     }
+  },
+  {
+    "code": "mx32KzZkvqpyX8tg",
+    "title": "Futures Rewritten",
+    "encounter": "Futures Rewritten",
+    "players": [
+      "吸貓貓@迦樓羅",
+      "塔塔落@利維坦",
+      "芙莉蓮霧@奧汀",
+      "豆腐出沒注意@利維坦",
+      "彩飄零燕@奧汀",
+      "美式居合@利維坦",
+      "嚴選豆奶@迦樓羅",
+      "良女易悲@伊弗利特"
+    ],
+    "fight_id": 5,
+    "duration_ms": 1110493,
+    "clear_dt_ms": 1798741931221,
+    "jobs": {
+      "吸貓貓@迦樓羅": "Paladin",
+      "塔塔落@利維坦": "Reaper",
+      "芙莉蓮霧@奧汀": "BlackMage",
+      "豆腐出沒注意@利維坦": "Astrologian",
+      "彩飄零燕@奧汀": "Scholar",
+      "美式居合@利維坦": "Samurai",
+      "嚴選豆奶@迦樓羅": "DarkKnight",
+      "良女易悲@伊弗利特": "Bard"
+    }
   }
 ]
