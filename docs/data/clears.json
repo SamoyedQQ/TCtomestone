@@ -160146,5 +160146,117 @@
       "尋找人類@利維坦": "Gunbreaker",
       "小犬@鳳凰": "Monk"
     }
+  },
+  {
+    "code": "6g7GVPw21h9myWnd",
+    "title": "Futures Rewritten",
+    "encounter": "Oracle of Darkness / Usurper of Frost / ... ",
+    "players": [
+      "血兔@迦樓羅",
+      "方糖拉@利維坦",
+      "藍職龍奇@巴哈姆特",
+      "Fluxy@巴哈姆特",
+      "低茶@鳳凰",
+      "零殤@巴哈姆特",
+      "Sere雪莎@伊弗利特",
+      "Ecnal@鳳凰"
+    ],
+    "fight_id": 3,
+    "duration_ms": 1131708,
+    "clear_dt_ms": 1798778294450,
+    "jobs": {
+      "血兔@迦樓羅": "Bard",
+      "方糖拉@利維坦": "Astrologian",
+      "藍職龍奇@巴哈姆特": "Reaper",
+      "Fluxy@巴哈姆特": "Ninja",
+      "低茶@鳳凰": "Paladin",
+      "零殤@巴哈姆特": "Scholar",
+      "Sere雪莎@伊弗利特": "Pictomancer",
+      "Ecnal@鳳凰": "DarkKnight"
+    }
+  },
+  {
+    "code": "c7rMH1vt2NmwAPYC",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "送你原石@巴哈姆特",
+      "電子幽靈@奧汀",
+      "舉舉@利維坦",
+      "Risen@鳳凰",
+      "星天爆擊打@鳳凰",
+      "Niness@迦樓羅",
+      "Sekiro@迦樓羅",
+      "Umi@奧汀"
+    ],
+    "fight_id": 12,
+    "duration_ms": 1095948,
+    "clear_dt_ms": 1798772235083,
+    "jobs": {
+      "送你原石@巴哈姆特": "DarkKnight",
+      "電子幽靈@奧汀": "Dragoon",
+      "舉舉@利維坦": "Summoner",
+      "Risen@鳳凰": "Dancer",
+      "星天爆擊打@鳳凰": "Samurai",
+      "Niness@迦樓羅": "Paladin",
+      "Sekiro@迦樓羅": "WhiteMage",
+      "Umi@奧汀": "Scholar"
+    }
+  },
+  {
+    "code": "3pKjMqdFyDYghW49",
+    "title": "Ultimates (Legacy)",
+    "encounter": "living liquid / liquid hand / ... ",
+    "players": [
+      "垮頌@利維坦",
+      "安茲烏爾·恭@迦樓羅",
+      "最純的哈士奇@迦樓羅",
+      "帥就完事o@鳳凰",
+      "哭泣的靈魂@鳳凰",
+      "菲爾約@巴哈姆特",
+      "賴蟲蟲@泰坦",
+      "Bdo水余月@鳳凰"
+    ],
+    "fight_id": 6,
+    "duration_ms": 954457,
+    "clear_dt_ms": 1798778749098,
+    "jobs": {
+      "垮頌@利維坦": "Dancer",
+      "安茲烏爾·恭@迦樓羅": "BlackMage",
+      "最純的哈士奇@迦樓羅": "Samurai",
+      "帥就完事o@鳳凰": "Paladin",
+      "哭泣的靈魂@鳳凰": "WhiteMage",
+      "菲爾約@巴哈姆特": "Pictomancer",
+      "賴蟲蟲@泰坦": "Sage",
+      "Bdo水余月@鳳凰": "Warrior"
+    }
+  },
+  {
+    "code": "1KLn4t76mNrdRGg8",
+    "title": "Ultimates (Legacy)",
+    "encounter": "The Epic of Alexander",
+    "players": [
+      "Abao@迦樓羅",
+      "昇昇owo@巴哈姆特",
+      "行舟浮生@利維坦",
+      "花無十一日紅@迦樓羅",
+      "軟萌凱凱醬@奧汀",
+      "吾視聽兩不聞@鳳凰",
+      "柯基犬@奧汀",
+      "Chima@伊弗利特"
+    ],
+    "fight_id": 50,
+    "duration_ms": 966049,
+    "clear_dt_ms": 1798742265666,
+    "jobs": {
+      "Abao@迦樓羅": "Ninja",
+      "昇昇owo@巴哈姆特": "WhiteMage",
+      "行舟浮生@利維坦": "Warrior",
+      "花無十一日紅@迦樓羅": "Monk",
+      "軟萌凱凱醬@奧汀": "Sage",
+      "吾視聽兩不聞@鳳凰": "Summoner",
+      "柯基犬@奧汀": "Paladin",
+      "Chima@伊弗利特": "Machinist"
+    }
   }
 ]
