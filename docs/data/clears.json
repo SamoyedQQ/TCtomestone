@@ -161042,5 +161042,257 @@
       "宸仔@伊弗利特": "Paladin",
       "Mira@奧汀": "RedMage"
     }
+  },
+  {
+    "code": "DYKMfnrW48cyawFR",
+    "title": "20270102-2",
+    "encounter": "Futures Rewritten",
+    "players": [
+      "藍職龍奇@巴哈姆特",
+      "電漿衝鋒槍@奧汀",
+      "冠老闆@利維坦",
+      "拉la@伊弗利特",
+      "Ecnal@鳳凰",
+      "拉碧斯拉祖利@泰坦",
+      "零殤@巴哈姆特",
+      "玖玖@迦樓羅"
+    ],
+    "fight_id": 1,
+    "duration_ms": 1114050,
+    "clear_dt_ms": 1798860932704,
+    "jobs": {
+      "藍職龍奇@巴哈姆特": "Reaper",
+      "電漿衝鋒槍@奧汀": "Bard",
+      "冠老闆@利維坦": "Dragoon",
+      "拉la@伊弗利特": "Paladin",
+      "Ecnal@鳳凰": "DarkKnight",
+      "拉碧斯拉祖利@泰坦": "Astrologian",
+      "零殤@巴哈姆特": "Scholar",
+      "玖玖@迦樓羅": "BlackMage"
+    }
+  },
+  {
+    "code": "JrmZ32ywLVYDdpBC",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "力特kami@鳳凰",
+      "氷@泰坦",
+      "先輩的紅茶@伊弗利特",
+      "藍星kero@泰坦",
+      "路人a@泰坦",
+      "小曾@伊弗利特",
+      "飽結@泰坦",
+      "小p噗噗@伊弗利特"
+    ],
+    "fight_id": 4,
+    "duration_ms": 837485,
+    "clear_dt_ms": 1798830991493,
+    "jobs": {
+      "力特kami@鳳凰": "Ninja",
+      "氷@泰坦": "Warrior",
+      "先輩的紅茶@伊弗利特": "BlackMage",
+      "藍星kero@泰坦": "Scholar",
+      "路人a@泰坦": "Summoner",
+      "小曾@伊弗利特": "Astrologian",
+      "飽結@泰坦": "Paladin",
+      "小p噗噗@伊弗利特": "Machinist"
+    }
+  },
+  {
+    "code": "JrmZ32ywLVYDdpBC",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "Chima@伊弗利特",
+      "寒鐵德魯伊@利維坦",
+      "悠然誠心@利維坦",
+      "柯基犬@奧汀",
+      "小p噗噗@伊弗利特",
+      "Umisa@迦樓羅",
+      "雪莉的放大鏡@巴哈姆特",
+      "Hong@伊弗利特"
+    ],
+    "fight_id": 24,
+    "duration_ms": 913265,
+    "clear_dt_ms": 1798842471207,
+    "jobs": {
+      "Chima@伊弗利特": "Ninja",
+      "寒鐵德魯伊@利維坦": "Scholar",
+      "悠然誠心@利維坦": "DarkKnight",
+      "柯基犬@奧汀": "Astrologian",
+      "小p噗噗@伊弗利特": "Summoner",
+      "Umisa@迦樓羅": "Paladin",
+      "雪莉的放大鏡@巴哈姆特": "Machinist",
+      "Hong@伊弗利特": "Monk"
+    }
+  },
+  {
+    "code": "pmTBLNkxQraYFJ7w",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "冰雪萌萌@鳳凰",
+      "Yee不小心@泰坦",
+      "唐哥@利維坦",
+      "語蓉@鳳凰",
+      "巴巴@伊弗利特",
+      "石川澪@伊弗利特",
+      "廢材ovo@巴哈姆特",
+      "Sylvia@利維坦"
+    ],
+    "fight_id": 5,
+    "duration_ms": 1074836,
+    "clear_dt_ms": 1796307582880,
+    "jobs": {
+      "冰雪萌萌@鳳凰": "Monk",
+      "Yee不小心@泰坦": "Warrior",
+      "唐哥@利維坦": "Samurai",
+      "語蓉@鳳凰": "Scholar",
+      "巴巴@伊弗利特": "DarkKnight",
+      "石川澪@伊弗利特": "Pictomancer",
+      "廢材ovo@巴哈姆特": "Dancer",
+      "Sylvia@利維坦": "WhiteMage"
+    }
+  },
+  {
+    "code": "Zw2n3AmRyGLb6JPY",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "Iehtan@泰坦",
+      "黑面旅神@伊弗利特",
+      "未花@利維坦",
+      "日光@迦樓羅",
+      "致逝去的辰光@迦樓羅",
+      "臧比@巴哈姆特",
+      "露娜老公@迦樓羅",
+      "水母·苦拉給@鳳凰"
+    ],
+    "fight_id": 13,
+    "duration_ms": 1097965,
+    "clear_dt_ms": 1796310905970,
+    "jobs": {
+      "Iehtan@泰坦": "Samurai",
+      "黑面旅神@伊弗利特": "Machinist",
+      "未花@利維坦": "Sage",
+      "日光@迦樓羅": "Gunbreaker",
+      "致逝去的辰光@迦樓羅": "DarkKnight",
+      "臧比@巴哈姆特": "BlackMage",
+      "露娜老公@迦樓羅": "Pictomancer",
+      "水母·苦拉給@鳳凰": "Astrologian"
+    }
+  },
+  {
+    "code": "cmnr4qFWQPAJ63DV",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Omega / Omega-M / Alpha Omega",
+    "players": [
+      "瀧@伊弗利特",
+      "新手一名@伊弗利特",
+      "是瑞奇阿@迦樓羅",
+      "Kaizer@奧汀",
+      "Racqn@伊弗利特",
+      "逼欸逼u@利維坦",
+      "日式豬排@利維坦",
+      "Lunsix@泰坦"
+    ],
+    "fight_id": 1,
+    "duration_ms": 1126908,
+    "clear_dt_ms": 1796315824165,
+    "jobs": {
+      "瀧@伊弗利特": "Pictomancer",
+      "新手一名@伊弗利特": "Paladin",
+      "是瑞奇阿@迦樓羅": "Samurai",
+      "Kaizer@奧汀": "BlackMage",
+      "Racqn@伊弗利特": "Bard",
+      "逼欸逼u@利維坦": "Scholar",
+      "日式豬排@利維坦": "Astrologian",
+      "Lunsix@泰坦": "DarkKnight"
+    }
+  },
+  {
+    "code": "cmnr4qFWQPAJ63DV",
+    "title": "Ultimates (Legacy)",
+    "encounter": "left eye / right eye / ... ",
+    "players": [
+      "Lunsix@泰坦",
+      "南瓜瓜@迦樓羅",
+      "烏爾加特林@泰坦",
+      "燉牛肉超好吃@奧汀",
+      "兔兔兔兔兔兔@泰坦",
+      "標@泰坦",
+      "河玟@利維坦",
+      "抱歉我沒守約@奧汀"
+    ],
+    "fight_id": 40,
+    "duration_ms": 1077167,
+    "clear_dt_ms": 1796481316360,
+    "jobs": {
+      "Lunsix@泰坦": "Warrior",
+      "南瓜瓜@迦樓羅": "Dragoon",
+      "烏爾加特林@泰坦": "Dancer",
+      "燉牛肉超好吃@奧汀": "Gunbreaker",
+      "兔兔兔兔兔兔@泰坦": "Astrologian",
+      "標@泰坦": "Reaper",
+      "河玟@利維坦": "Sage",
+      "抱歉我沒守約@奧汀": "Pictomancer"
+    }
+  },
+  {
+    "code": "n3LFGhgZdJpR1xqt",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "阿爾薇特@伊弗利特",
+      "瑛@伊弗利特",
+      "Dogge@伊弗利特",
+      "歪歪@伊弗利特",
+      "Dalado@巴哈姆特",
+      "魈月@伊弗利特",
+      "熱狗人@伊弗利特",
+      "彌默@伊弗利特"
+    ],
+    "fight_id": 5,
+    "duration_ms": 872724,
+    "clear_dt_ms": 1796310399977,
+    "jobs": {
+      "阿爾薇特@伊弗利特": "Paladin",
+      "瑛@伊弗利特": "Dancer",
+      "Dogge@伊弗利特": "RedMage",
+      "歪歪@伊弗利特": "Astrologian",
+      "Dalado@巴哈姆特": "Warrior",
+      "魈月@伊弗利特": "Scholar",
+      "熱狗人@伊弗利特": "Monk",
+      "彌默@伊弗利特": "BlackMage"
+    }
+  },
+  {
+    "code": "n3LFGhgZdJpR1xqt",
+    "title": "Ultimates (Legacy)",
+    "encounter": "Garuda / Titan / ... ",
+    "players": [
+      "阿爾薇特@伊弗利特",
+      "瑛@伊弗利特",
+      "Dogge@伊弗利特",
+      "歪歪@伊弗利特",
+      "Dalado@巴哈姆特",
+      "魈月@伊弗利特",
+      "熱狗人@伊弗利特",
+      "彌默@伊弗利特"
+    ],
+    "fight_id": 8,
+    "duration_ms": 877196,
+    "clear_dt_ms": 1796312234596,
+    "jobs": {
+      "阿爾薇特@伊弗利特": "Paladin",
+      "瑛@伊弗利特": "Dancer",
+      "Dogge@伊弗利特": "RedMage",
+      "歪歪@伊弗利特": "Astrologian",
+      "Dalado@巴哈姆特": "Warrior",
+      "魈月@伊弗利特": "Scholar",
+      "熱狗人@伊弗利特": "Monk",
+      "彌默@伊弗利特": "BlackMage"
+    }
   }
 ]
